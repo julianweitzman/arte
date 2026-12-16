@@ -10,5 +10,6 @@
 - Distinguir descripción observable, contexto documentado y análisis personal. Los títulos derivados de nombres de archivo son provisionales.
 - Las plantillas son fichas Markdown para documentar obras, no modelos visuales para generar imágenes. Adaptar sus campos al medio y omitir lo que no corresponda.
 - Antes de publicar, revisar el diff, los enlaces relativos y que solo se incluyan archivos del alcance de la tarea.
-- Limitar la colección a tres categorías principales: pintura, escultura y arquitectura. Pintura engloba dibujo, grabado y otras variantes, según la clasificación acordada con el usuario.
-- Registrar los subgéneros o modalidades dentro de cada categoría, sin convertirlos automáticamente en categorías principales. Las plantillas base son `pintura.md`, `escultura.md` y `arquitectura.md`; ampliar sus variantes según las obras incorporadas.
+- Limitar la colección a dos categorías principales: pintura y escultura. Pintura engloba dibujo, grabado y otras variantes, según la clasificación acordada con el usuario.
+- Registrar los subgéneros o modalidades dentro de cada categoría, sin convertirlos automáticamente en categorías principales. Las plantillas base son `pintura.md` y `escultura.md`; ampliar sus variantes según las obras incorporadas.
+- Incluir los cuadros arquitectónicos como género temático dentro de pintura. No catalogar edificios ni proyectos arquitectónicos como categoría independiente.

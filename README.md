@@ -1,6 +1,6 @@
 # Arte
 
-Colección de artes prácticas organizada en pintura, escultura y arquitectura, con fichas para registrar autoría, técnica, contexto, fuentes e impresiones personales.
+Colección de artes prácticas organizada en pintura y escultura, con fichas para registrar autoría, técnica, contexto, fuentes e impresiones personales.
 
 ## Obras
 
@@ -13,13 +13,14 @@ Los títulos actuales son provisionales y provienen de los nombres de archivo. S
 
 ## Plantillas
 
-Las fichas se organizan en tres categorías principales. Cada una admite subgéneros o modalidades; en esta colección, pintura engloba también dibujo, grabado y otras variantes.
+Las fichas se organizan en dos categorías principales. Cada una admite subgéneros o modalidades; en esta colección, pintura engloba también dibujo, grabado y otras variantes.
 
 | Categoría | Ejemplos de subgéneros o modalidades |
 | --- | --- |
 | [Pintura](plantillas/pintura.md) | Pintura, dibujo, grabado |
 | [Escultura](plantillas/escultura.md) | Bulto redondo, relieve, instalación escultórica |
-| [Arquitectura](plantillas/arquitectura.md) | Residencial, religiosa, civil, industrial |
+
+Los cuadros arquitectónicos se documentan con la plantilla de pintura, indicando «arquitectónico» en el género temático.
 
 Los ejemplos son orientativos: completar el campo de subgénero según la obra y ampliar las variantes a medida que crezca la colección.
 

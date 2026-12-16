@@ -12,7 +12,7 @@
 ## Datos específicos
 
 - **Subgénero / modalidad (pintura, dibujo, grabado, etc.):** Por confirmar
-- **Género temático (retrato, paisaje, naturaleza muerta, etc.):** Por confirmar
+- **Género temático (retrato, paisaje, naturaleza muerta, arquitectónico, etc.):** Por confirmar
 - **Técnica:** Por confirmar
 - **Soporte:** Por confirmar
 - **Dimensiones (alto × ancho, unidad):** Por confirmar
