@@ -1,6 +1,6 @@
 # Pautas del repositorio
 
-- Este repositorio guarda obras de arte y fichas para documentarlas. Escribir en español y conservar los títulos originales cuando se conozcan.
+- Este repositorio guarda obras de artes prácticas y fichas para documentarlas. Escribir en español y conservar los títulos originales cuando se conozcan.
 - Trabajar exclusivamente en `main`. Al terminar cada tarea, revisar, hacer commit y subir los cambios a `origin/main`, según lo solicitado por el usuario.
 - Mantener este `AGENTS.md` actualizado con las decisiones y convenciones que acordemos durante el trabajo.
 - Guardar archivos de las obras en `files/`, fichas en `obras/` y modelos reutilizables en `plantillas/`. Mantener el índice del README actualizado.
@@ -10,3 +10,5 @@
 - Distinguir descripción observable, contexto documentado y análisis personal. Los títulos derivados de nombres de archivo son provisionales.
 - Las plantillas son fichas Markdown para documentar obras, no modelos visuales para generar imágenes. Adaptar sus campos al medio y omitir lo que no corresponda.
 - Antes de publicar, revisar el diff, los enlaces relativos y que solo se incluyan archivos del alcance de la tarea.
+- Limitar la colección a tres categorías principales: pintura, escultura y arquitectura. Pintura engloba dibujo, grabado y otras variantes, según la clasificación acordada con el usuario.
+- Registrar los subgéneros o modalidades dentro de cada categoría, sin convertirlos automáticamente en categorías principales. Las plantillas base son `pintura.md`, `escultura.md` y `arquitectura.md`; ampliar sus variantes según las obras incorporadas.

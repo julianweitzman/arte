@@ -1,6 +1,6 @@
 # [Título de la obra]
 
-- **Tipo de ficha:** Cine, video o animación
+- **Categoría:** Escultura
 - **Autoría:** Por confirmar
 - **Título original:** Por confirmar
 - **Fecha de creación:** Por confirmar
@@ -11,12 +11,13 @@
 
 ## Datos específicos
 
-- **Dirección y otros créditos:** Por confirmar
-- **Duración:** Por confirmar
-- **Técnica / formato:** Por confirmar
-- **Sonido e idioma:** Por confirmar
-- **Versión / montaje:** Por confirmar
-- **Enlace de visionado:** Por confirmar
+- **Subgénero / modalidad (bulto redondo, relieve, instalación escultórica, etc.):** Por confirmar
+- **Tema o función:** Por confirmar
+- **Materiales:** Por confirmar
+- **Técnica de realización:** Por confirmar
+- **Dimensiones (alto × ancho × profundidad, unidad):** Por confirmar
+- **Espacio y montaje:** Por confirmar
+- **Interacción o recorrido:** Por confirmar
 
 ## Archivo o referencia
 

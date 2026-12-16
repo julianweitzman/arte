@@ -1,6 +1,6 @@
 # [Título de la obra]
 
-- **Tipo de ficha:** Fotografía
+- **Categoría:** Arquitectura
 - **Autoría:** Por confirmar
 - **Título original:** Por confirmar
 - **Fecha de creación:** Por confirmar
@@ -11,11 +11,16 @@
 
 ## Datos específicos
 
-- **Procedimiento (analógico / digital / otro):** Por confirmar
-- **Fecha y lugar de captura:** Por confirmar
-- **Revelado o edición:** Por confirmar
-- **Soporte y dimensiones de la copia:** Por confirmar
-- **Serie / edición:** Por confirmar
+- **Subgénero / tipología (residencial, religiosa, civil, industrial, etc.):** Por confirmar
+- **Función original y uso actual:** Por confirmar
+- **Ubicación (ciudad, país y emplazamiento):** Por confirmar
+- **Proyecto, construcción e intervenciones (fechas):** Por confirmar
+- **Equipo de proyecto y construcción:** Por confirmar
+- **Materiales y sistema constructivo:** Por confirmar
+- **Dimensiones / superficie (unidad):** Por confirmar
+- **Organización espacial y relación con el entorno:** Por confirmar
+- **Estado de la obra (proyecto, construida, modificada, demolida, etc.):** Por confirmar
+- **Planos, fotografías y otras referencias:** Por confirmar
 
 ## Archivo o referencia
 

@@ -1,6 +1,6 @@
 # [Título de la obra]
 
-- **Tipo de ficha:** Obra literaria
+- **Categoría:** Pintura
 - **Autoría:** Por confirmar
 - **Título original:** Por confirmar
 - **Fecha de creación:** Por confirmar
@@ -11,11 +11,12 @@
 
 ## Datos específicos
 
-- **Género:** Por confirmar
-- **Idioma original:** Por confirmar
-- **Edición consultada (editorial y año):** Por confirmar
-- **Traducción:** Por confirmar
-- **Extensión:** Por confirmar
+- **Subgénero / modalidad (pintura, dibujo, grabado, etc.):** Por confirmar
+- **Género temático (retrato, paisaje, naturaleza muerta, etc.):** Por confirmar
+- **Técnica:** Por confirmar
+- **Soporte:** Por confirmar
+- **Dimensiones (alto × ancho, unidad):** Por confirmar
+- **Serie / edición:** Por confirmar
 
 ## Archivo o referencia
 
