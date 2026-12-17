@@ -3,7 +3,6 @@
 ## Pendiente
 
 - [ ] Corroborar en una fuente primaria la autoría y el título de `01-nature-of-fear`, y verificar su fecha de ejecución.
-- [ ] Concretar el vocabulario inicial de géneros; se acordó añadir temas y sensaciones al comentar cada obra con el usuario.
 
 ## Realizado
 
@@ -15,3 +14,4 @@
 - 2026-12-17: Trasladados los pendientes y el historial a `registro.md`, con referencia desde `AGENTS.md`.
 - 2026-12-17: Acordado comenzar las etiquetas por géneros y reservar temas y sensaciones para los comentarios del usuario sobre cada obra.
 - 2026-12-17: Ampliada la búsqueda de `01-nature-of-fear` a las selecciones de obras de [EIGEN + ART](https://eigen-art.com/en/artists/nicola-samori/works/works/), [gallery rosenfeld](https://galleryrosenfeld.com/artists/20-nicola-samori/works/) y [Selected Artists Collection](https://selected-artists.com/selected-artists-collection). No se obtuvo una identificación primaria de la imagen; se mantiene el pendiente de autoría, título y fecha.
+- 2026-12-17: Completado el acuerdo del vocabulario inicial de géneros: `retrato`, `religioso`, `paisaje`, `naturaleza-muerta` y `arquitectonico`. Aplicada `religioso` a *june 27 (crowned)*; `01-nature-of-fear` conserva las etiquetas vacías hasta su identificación. Temas y sensaciones se añadirán al comentar las obras con el usuario.
