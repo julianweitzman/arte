@@ -6,84 +6,36 @@
 
 Las 12 imágenes están en `files/` con sus nombres originales. «Arquitectura visionaria» designa el conjunto de trabajo, sin acreditar títulos, autorías ni una serie artística. Los auxiliares `:Zone.Identifier` se eliminaron; no requieren notas propias.
 
-Cada sección contiene el mismo plan para una imagen. La investigación y las fichas quedan pendientes. No se encontraron duplicados binarios; falta comprobar si hay distintas reproducciones de una misma obra.
+Se han redactado las fichas de los archivos 01–05; sus limitaciones documentales se detallan en cada pendiente y en «Estado de la investigación» de `AGENTS.md`. Los archivos 06–12 conservan el plan de investigación y redacción. No se encontraron duplicados binarios; falta comprobar si hay distintas reproducciones de una misma obra.
 
 Usar la plantilla de pintura para pinturas, dibujos o grabados de tema arquitectónico. No catalogar edificios ni proyectos arquitectónicos como categoría independiente; si una imagen queda fuera del alcance de la colección, registrarlo antes de crear su ficha.
 
 #### Archivo 01 — `-qYQ9gV4oi8S…`
 
-[Imagen original](files/-qYQ9gV4oi8SQltXOU1fay-VNNTeVAXnCVTFIXAZ8aS6ZDbP4VdAtq5_OxfY6kZpuX45HErNenpu9QkCh2MjtmMoCRHrrOEzkdcaRtx_fp6qN5NmqFHxvJk9uGTvuZXoQrOk_KHBmYJfcuyPklGG7trCRZMfNNPvWV8OsWCHeCdIJZ10-wo2o6azIwela1fu.jpeg)
-
-Identificador: `-qYQ9gV4oi8SQltXOU1fay-VNNTeVAXnCVTFIXAZ8aS6ZDbP4VdAtq5_OxfY6kZpuX45HErNenpu9QkCh2MjtmMoCRHrrOEzkdcaRtx_fp6qN5NmqFHxvJk9uGTvuZXoQrOk_KHBmYJfcuyPklGG7trCRZMfNNPvWV8OsWCHeCdIJZ10-wo2o6azIwela1fu.jpeg`.
-
-- [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
-- [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
-- [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Aplicar `arquitectonico` si corresponde; reservar temas y sensaciones para los aportes del usuario.
-- [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Revisar la imagen y crear su [ficha](<obras/-qYQ9gV4oi8SQltXOU1fay-VNNTeVAXnCVTFIXAZ8aS6ZDbP4VdAtq5_OxfY6kZpuX45HErNenpu9QkCh2MjtmMoCRHrrOEzkdcaRtx_fp6qN5NmqFHxvJk9uGTvuZXoQrOk_KHBmYJfcuyPklGG7trCRZMfNNPvWV8OsWCHeCdIJZ10-wo2o6azIwela1fu.md>), con contexto, citas, etiqueta `arquitectonico` y «Opinión» vacía.
+- [x] Conservar el original e incorporar la ficha al índice.
 
 #### Archivo 02 — `BIbZvSrfKNnL…`
 
-[Imagen original](files/BIbZvSrfKNnL8Aj9EBRfJFeZyaz_H76JHIN93y67qTfhUuo0Z0wtrmJmc4SXiUIWuD54PCH28iU7hpUO2OTyZI0nJxFNQHoL_QXX5CtoNVuuPV_5DaEzr1EFgRrsnMyGYVQK9wcQRYlqZOkvQUIctJ3d1waIVQ5GpcYGL-fnTL_N3Jrk9mOztbBzkbkeEydf.jpeg)
-
-Identificador: `BIbZvSrfKNnL8Aj9EBRfJFeZyaz_H76JHIN93y67qTfhUuo0Z0wtrmJmc4SXiUIWuD54PCH28iU7hpUO2OTyZI0nJxFNQHoL_QXX5CtoNVuuPV_5DaEzr1EFgRrsnMyGYVQK9wcQRYlqZOkvQUIctJ3d1waIVQ5GpcYGL-fnTL_N3Jrk9mOztbBzkbkeEydf.jpeg`.
-
-- [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
-- [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
-- [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Aplicar `arquitectonico` si corresponde; reservar temas y sensaciones para los aportes del usuario.
-- [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Revisar la imagen y crear su [ficha](<obras/BIbZvSrfKNnL8Aj9EBRfJFeZyaz_H76JHIN93y67qTfhUuo0Z0wtrmJmc4SXiUIWuD54PCH28iU7hpUO2OTyZI0nJxFNQHoL_QXX5CtoNVuuPV_5DaEzr1EFgRrsnMyGYVQK9wcQRYlqZOkvQUIctJ3d1waIVQ5GpcYGL-fnTL_N3Jrk9mOztbBzkbkeEydf.md>), con contexto, citas, etiqueta `arquitectonico` y «Opinión» vacía.
+- [x] Conservar el original e incorporar la ficha al índice.
 
 #### Archivo 03 — `G66xQGS4Ta7b…`
 
-[Imagen original](files/G66xQGS4Ta7bCMss8T5WrqwT19Vw_hef2E96mItJnk0wPoFJ-Dp5jS7UjUmSoKOs4WuqW4nDfkzyMxKw34oYtRUykig_fi9lJgJc3RH-KmnzwyrOm6nMTfw1AFpCL4ypKKcJKCbusJZ8CsIz69w_t40BU4n01jvkkM2CthoOeAYgZw6d6RX3uRz4Wu6jtpq8.jpeg)
-
-Identificador: `G66xQGS4Ta7bCMss8T5WrqwT19Vw_hef2E96mItJnk0wPoFJ-Dp5jS7UjUmSoKOs4WuqW4nDfkzyMxKw34oYtRUykig_fi9lJgJc3RH-KmnzwyrOm6nMTfw1AFpCL4ypKKcJKCbusJZ8CsIz69w_t40BU4n01jvkkM2CthoOeAYgZw6d6RX3uRz4Wu6jtpq8.jpeg`.
-
-- [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
-- [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
-- [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Aplicar `arquitectonico` si corresponde; reservar temas y sensaciones para los aportes del usuario.
-- [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Revisar la imagen y crear su [ficha](<obras/G66xQGS4Ta7bCMss8T5WrqwT19Vw_hef2E96mItJnk0wPoFJ-Dp5jS7UjUmSoKOs4WuqW4nDfkzyMxKw34oYtRUykig_fi9lJgJc3RH-KmnzwyrOm6nMTfw1AFpCL4ypKKcJKCbusJZ8CsIz69w_t40BU4n01jvkkM2CthoOeAYgZw6d6RX3uRz4Wu6jtpq8.md>), con contexto, citas, etiqueta `arquitectonico` y «Opinión» vacía.
+- [x] Conservar el original e incorporar la ficha al índice.
+- [ ] Corroborar en la reproducción primaria de la BnF la correspondencia exacta con la lámina 21 del proyecto 16; se conserva el título utilizado por Liang Shui.
 
 #### Archivo 04 — `HfO1sV-VXvw3…`
 
-[Imagen original](files/HfO1sV-VXvw3GUuidSe2KaIVsI6rAcxTi6D9FzkguVVnxgYL4ENXLPAvY6XB14X-qDCQZeacuwkP0Q8mAa6zjYy8XCtqeyMnkUDv1Sm5m6o_eUi1ZkAjgdPcdKIhNS-bhobPy7ui9Yfw__AdqxLkHFaCESKU5bazK3Ikvf7-XfWH5ujiVNyT2n3sL2JhO3FF.jpeg)
-
-Identificador: `HfO1sV-VXvw3GUuidSe2KaIVsI6rAcxTi6D9FzkguVVnxgYL4ENXLPAvY6XB14X-qDCQZeacuwkP0Q8mAa6zjYy8XCtqeyMnkUDv1Sm5m6o_eUi1ZkAjgdPcdKIhNS-bhobPy7ui9Yfw__AdqxLkHFaCESKU5bazK3Ikvf7-XfWH5ujiVNyT2n3sL2JhO3FF.jpeg`.
-
-- [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
-- [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
-- [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Aplicar `arquitectonico` si corresponde; reservar temas y sensaciones para los aportes del usuario.
-- [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Revisar la imagen y crear su [ficha](<obras/HfO1sV-VXvw3GUuidSe2KaIVsI6rAcxTi6D9FzkguVVnxgYL4ENXLPAvY6XB14X-qDCQZeacuwkP0Q8mAa6zjYy8XCtqeyMnkUDv1Sm5m6o_eUi1ZkAjgdPcdKIhNS-bhobPy7ui9Yfw__AdqxLkHFaCESKU5bazK3Ikvf7-XfWH5ujiVNyT2n3sL2JhO3FF.md>), con contexto, citas, etiqueta `arquitectonico` y «Opinión» vacía.
+- [x] Conservar el original e incorporar la ficha al índice.
 
 #### Archivo 05 — `MbWnWBmAgkQj…`
 
-[Imagen original](files/MbWnWBmAgkQjsn82C6DniaHxdYc8txlB-Pj-eV0Wx-WtBAbYEp4qznKok1sA6OZ-3hwO3Ohs2QMmPlqDvJTt7FQt253GnSiPZasDtkKkZkJF5BsMN2o6xaroku2oSXcSVkN8Scm8tl34jAt6Wh0-ukuqxxiyA7J8yZxLpQs9NeDxtdgwMY-WuspYS8YzRdg0.jpeg)
-
-Identificador: `MbWnWBmAgkQjsn82C6DniaHxdYc8txlB-Pj-eV0Wx-WtBAbYEp4qznKok1sA6OZ-3hwO3Ohs2QMmPlqDvJTt7FQt253GnSiPZasDtkKkZkJF5BsMN2o6xaroku2oSXcSVkN8Scm8tl34jAt6Wh0-ukuqxxiyA7J8yZxLpQs9NeDxtdgwMY-WuspYS8YzRdg0.jpeg`.
-
-- [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
-- [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
-- [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Aplicar `arquitectonico` si corresponde; reservar temas y sensaciones para los aportes del usuario.
-- [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Revisar la imagen y crear su [ficha](<obras/MbWnWBmAgkQjsn82C6DniaHxdYc8txlB-Pj-eV0Wx-WtBAbYEp4qznKok1sA6OZ-3hwO3Ohs2QMmPlqDvJTt7FQt253GnSiPZasDtkKkZkJF5BsMN2o6xaroku2oSXcSVkN8Scm8tl34jAt6Wh0-ukuqxxiyA7J8yZxLpQs9NeDxtdgwMY-WuspYS8YzRdg0.md>), con contexto, citas, etiqueta `arquitectonico` y «Opinión» vacía.
+- [x] Conservar el original e incorporar la ficha al índice.
+- [ ] Cotejar directamente el alzado del proyecto 15, lámina 13, con la imagen local para confirmar título, autoría y fecha; no confundirlo con la lámina 24, que muestra otra composición.
 
 #### Archivo 06 — `OuJrx3w18y6y…`
 
@@ -2007,3 +1959,5 @@ Identificador: `ShKOuhW_fq5FATur8dcaDNJQs0TzmHEOFLEnD4ncIbl8OeyRmszMkL4zCvrjC27a
 - 2026-12-17: Extraídas y verificadas 118 imágenes de los ZIP de pintura académica (83), romántica (25) y simbólica (10) a `files/`, sin modificar los originales. Comprobada la ausencia de duplicados binarios y conflictos de nombres. Añadidos en «Pendiente» los planes con una sección por imagen y actualizado el README. ZIP y auxiliares conservados localmente, fuera del commit.
 
 - 2026-12-17: Eliminados, por indicación del usuario, los tres ZIP ya extraídos y sus tres auxiliares `:Zone.Identifier`. Verificado nuevamente que las 118 imágenes de `files/` coinciden con el contenido de los ZIP antes de borrarlos. Actualizado el estado de los planes; conservado el historial.
+
+- 2026-12-17: Ejecutado el plan de los archivos 01–05 de Arquitectura visionaria: creadas cinco fichas de dibujos, cotejadas reproducciones documentales, añadido contexto con citas y actualizado el índice. Conservados los originales y sus nombres. Pendientes la comprobación primaria de la lámina del archivo 03 y la identificación exacta del archivo 05; los datos no confirmados se mantienen abiertos.
