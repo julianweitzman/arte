@@ -32,7 +32,7 @@ El campo `tags` del frontmatter reúne etiquetas de tres grupos:
 - **Géneros:** géneros artísticos o temáticos de la obra.
 - **Sensaciones:** lo que la obra hace sentir al usuario, según sus propias palabras.
 
-Comenzaremos por etiquetas de género. Los temas y las sensaciones se añadirán al comentar cada obra con el usuario. El vocabulario inicial de géneros es `retrato`, `religioso`, `paisaje`, `naturaleza-muerta` y `arquitectonico`. Aplicar solo los que correspondan a cada obra; las plantillas mantienen `tags: []` sin etiquetas predefinidas.
+Comenzaremos por etiquetas de género. Los temas y las sensaciones se añadirán al comentar cada obra con el usuario. El vocabulario inicial de géneros es `retrato`, `religioso`, `paisaje`, `naturaleza-muerta` y `arquitectonico`. También se acordó la etiqueta `arte-corporal`, aplicada a *june 27 (crowned)* por indicación del usuario. Aplicar solo los que correspondan a cada obra; las plantillas mantienen `tags: []` sin etiquetas predefinidas.
 
 ## Agregar una obra
 

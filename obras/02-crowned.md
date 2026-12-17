@@ -3,7 +3,7 @@ titulo: "june 27 (crowned)"
 autoria: "Nicola Samorì"
 fecha: "2014"
 categoria: pintura
-tags: [religioso]
+tags: [religioso, arte-corporal]
 ---
 
 # june 27 (crowned)
