@@ -12,8 +12,10 @@ tags: []
 
 ## Historia y contexto
 
-La reproducción de [Scene360](https://scene360.com/wp-content/uploads/2017/01/nicola-samori-03.jpg) coincide con la imagen local en la cabeza, el cuello, las manos y el paño. El archivo local presenta un encuadre horizontal diferente de esa reproducción cuadrada. En su [artículo sobre Nicola Samorì](https://scene360.com/art/103279/nicola-samori/), publicado el 13 de enero de 2017, Scene360 identifica la pintura como *L’Occhio Occidentale*. En esta ficha se utiliza la grafía *L’Occhio Occidental* indicada por el usuario.
+Nicola Samorì (Forlì, 1977) desarrolla una pintura vinculada a los maestros del Renacimiento y del siglo XVII. Su formación académica y su interés por la tradición figurativa occidental conviven con una práctica de transformación de las imágenes: la precisión del dibujo y el claroscuro sirven de base para alterar la integridad de los cuerpos representados. La [Quadriennale di Roma](https://arbiq.quadriennalediroma.org/oggetti/26411-samori-nicola) sitúa esa revisión de la tradición en torno a la vulnerabilidad de la figura y al repertorio del martirio.
 
-[Artnet menciona una obra de ese título fechada en 2013](https://www.artnet.com/artists/nicol%C3%A0-samor%C3%AC/). La misma composición aparece en [ARTBURGAC, el 4 de junio de 2013](https://artburgac.blogspot.com/2013/06/nicola-samori.html), lo que documenta su circulación en esa fecha. El año de ejecución, la técnica y las dimensiones quedan por confirmar en una ficha primaria de la obra.
+En *L’Occhio Occidental*, una figura de torso parcialmente descubierto emerge de un fondo oscuro. Una mano se recoge sobre el pecho mientras el otro brazo se extiende; la cabeza presenta una forma ahuecada y un rostro sin facciones reconocibles. La iluminación destaca el cuerpo y las manos frente a la oscuridad del entorno.
+
+La obra se inscribe en el diálogo de Samorì con la representación histórica del cuerpo. Su práctica reúne referencias a Holbein, Miguel Ángel y Caravaggio con el interés por la transformación material de la imagen presente en Lucio Fontana y el arte italiano de posguerra. El [ensayo de la Kunsthalle Tübingen para *Fegefeuer / Purgatory*](https://galleryrosenfeld.com/usr/library/documents/main/Press-Release-Nicola-Samori-Kunstalle.pdf) describe cómo sus intervenciones sobre figuras de apariencia clásica convierten la superficie pictórica en parte activa de la representación.
 
 ## Opinión

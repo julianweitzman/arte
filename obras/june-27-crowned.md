@@ -12,10 +12,10 @@ tags: [religioso, arte-corporal]
 
 ## Historia y contexto
 
-La imagen del repositorio coincide con la reproducción de la ficha de gallery rosenfeld en la posición de la figura, la corona, la vara, el manto y las franjas que ocultan el rostro. La [ficha de la galería](https://galleryrosenfeld.com/artworks/251-nicola-samori-june-27-crowned-2014/) identifica título, autoría, año, material y dimensiones. Esos mismos datos figuran junto a la imagen en la primera página del comunicado de la exposición de 2014.
+*june 27 (crowned)*, realizada por Nicola Samorì en 2014, es una pintura al óleo sobre cobre de 120 × 100 cm. La corona de espinas, la vara y el manto remiten a la iconografía de Cristo durante la Pasión. Las franjas claras que descienden desde la cabeza ocultan el rostro, mientras el torso permanece parcialmente visible.
 
-La obra ilustra el [comunicado de *L’Âge Mûr*](https://galleryrosenfeld.com/usr/documents/exhibitions/press_release_url/18/Samori_press-release_LOW.pdf), la primera exposición individual del artista en el Reino Unido. El texto de la galería sitúa su práctica en un diálogo con la pintura histórica europea y en una investigación sobre el tiempo, la fragilidad y la relación entre imagen y materia. Describe el uso de superficies alteradas y pintura desprendida en su producción; no detalla el procedimiento particular de ejecución de esta obra.
+La obra formó parte de *L’Âge Mûr*, primera exposición individual de Samorì en el Reino Unido, celebrada en 2014 en rosenfeld porcini. El [texto de la exposición](https://galleryrosenfeld.com/usr/documents/exhibitions/press_release_url/18/Samori_press-release_LOW.pdf) sitúa la producción del artista en una reflexión sobre el tiempo y la fragilidad de la existencia. Su revisión de la pintura histórica europea, especialmente de Jusepe de Ribera, relaciona la vulnerabilidad del cuerpo con la transformación de la materia pictórica.
 
-El título conserva la grafía de la ficha de gallery rosenfeld; el comunicado de 2014 usa «June27 (crowned)». La colección y ubicación actuales no están indicadas en las fuentes consultadas; que la galería publique la obra no acredita su propiedad ni su ubicación actual.
+El cobre enlaza esta pintura con un soporte utilizado por los antiguos maestros por su capacidad para favorecer la precisión de la pincelada y los efectos de luz. En la práctica de Samorì, la figura humana y la superficie que la representa participan de una misma investigación sobre la piel, la materia y la pérdida de la imagen.
 
 ## Opinión

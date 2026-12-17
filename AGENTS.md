@@ -29,7 +29,7 @@
 3. Elegir la plantilla de pintura o escultura y crear la ficha en `obras/`. Si existe una imagen local, usar su mismo nombre base.
 4. Investigar la obra siguiendo las pautas de «Investigación y títulos» y cotejar visualmente la imagen con las fuentes consultadas.
 5. Completar el frontmatter, el título y «Historia y contexto» con los datos verificados. Marcar los datos desconocidos como «Por confirmar» y el título desconocido como «Título por confirmar».
-6. Insertar la imagen con un enlace relativo si es local y una descripción alternativa útil. Incorporar los enlaces de respaldo en «Historia y contexto».
+6. Insertar la imagen con un enlace relativo si es local y una descripción alternativa útil. Incorporar en «Historia y contexto» las citas que aporten información sobre el autor y el trasfondo de la obra.
 7. Añadir únicamente etiquetas acordadas y reservar «Opinión» para los aportes del usuario. Dejar esos campos vacíos cuando no haya contenido que incorporar.
 8. Actualizar el índice del README y el [registro de trabajo](registro.md), indicando lo incorporado y las cuestiones que sigan pendientes.
 9. Revisar la coherencia de la ficha, los enlaces y el diff antes de hacer commit y publicar en `origin/main`.
@@ -39,13 +39,14 @@
 - No inferir autoría, fecha, técnica, licencia ni procedencia a partir de la apariencia de una imagen. Indicar «Por confirmar» cuando falten datos y verificar los datos que se incorporen.
 - Distinguir descripción observable, contexto documentado y análisis personal. Usar el título real de la obra en el encabezado y en el índice; nunca deducirlo del nombre de la imagen. Si se desconoce, indicar «Título por confirmar» (no «Sin título», salvo que ese sea el título documentado). Los nombres de archivo son identificadores y no acreditan el título.
 - Al investigar una obra, cotejar visualmente la reproducción con la fuente y priorizar fichas del artista, galerías, museos y catálogos. No confundir títulos o fechas de artículos con los de las obras ilustradas.
-- Verificar los datos con fuentes adecuadas e integrar los enlaces de respaldo en «Historia y contexto». Las plantillas omiten origen del archivo, derechos/licencia y una sección independiente de fuentes.
+- Verificar los datos con fuentes adecuadas. Citar artículos en «Historia y contexto» cuando enriquezcan la comprensión del autor y del trasfondo de la obra, sin convertir las citas en pruebas narradas de su identificación. Las plantillas omiten origen del archivo, derechos/licencia y una sección independiente de fuentes.
 
 ## Formato de fichas y plantillas
 
+- «Historia y contexto» debe ser un texto formal sobre la obra, su autor y su trasfondo histórico y artístico. Excluir referencias a la conversación, al usuario o al asistente, a encargos o decisiones de redacción, al origen del archivo de imagen y al procedimiento de cotejo o confirmación de identidad. Las citas deben aportar contexto artístico e histórico, no narrar cómo se identificó la obra.
 - Las plantillas son fichas Markdown para documentar obras, no modelos visuales para generar imágenes. Adaptar sus campos al medio y omitir lo que no corresponda.
 - Las plantillas de pintura y escultura usan un formato básico: metadatos en frontmatter YAML, título, imagen, «Historia y contexto» y «Opinión». No añadir secciones independientes de descripción, análisis técnico o pendientes. Las fichas existentes también siguen este formato.
-- Los modelos de `plantillas/` conservan campos vacíos para futuras obras; no son pendientes de investigación. En las fichas, indicar «Por confirmar» para los metadatos desconocidos y explicar las limitaciones relevantes en el contexto. Reservar «Opinión» para las palabras o ideas aportadas por el usuario; no completar esa sección con opiniones del asistente.
+- Los modelos de `plantillas/` conservan campos vacíos para futuras obras; no son pendientes de investigación. En las fichas, indicar «Por confirmar» para los metadatos desconocidos; registrar las limitaciones de investigación en «Estado de la investigación», sin trasladar el proceso de verificación al contexto. Reservar «Opinión» para las palabras o ideas aportadas por el usuario; no completar esa sección con opiniones del asistente.
 
 ## Metadatos y etiquetas
 
@@ -60,4 +61,4 @@
 
 - Actualizar el [registro de trabajo](registro.md) al terminar cada tarea. Mantener los pendientes concretos y anotar el trabajo realizado con fecha y una descripción breve.
 - Marcar un pendiente como completado solo cuando se haya resuelto y registrar el resultado en «Realizado». Conservar las entradas anteriores para mantener el historial.
-- Registrar las tareas en ese archivo; explicar las limitaciones documentales de cada obra en su ficha y resumir su estado en «Estado de la investigación».
+- Registrar las tareas en ese archivo y las limitaciones documentales en «Estado de la investigación». Los metadatos desconocidos permanecen como «Por confirmar» en la ficha.

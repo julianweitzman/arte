@@ -12,7 +12,7 @@ tags: []
 
 ## Historia y contexto
 
-[Datos históricos y contexto documentado de la obra. Integrar aquí los enlaces que respalden la información.]
+[Texto formal sobre la obra, su autor y su trasfondo histórico y artístico. Citar artículos que enriquezcan ese contexto. Omitir la conversación, el origen del archivo de imagen y el proceso de identificación.]
 
 ## Opinión
 
