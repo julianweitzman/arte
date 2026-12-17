@@ -32,7 +32,7 @@ El campo `tags` del frontmatter reúne etiquetas de tres grupos:
 - **Géneros:** géneros artísticos o temáticos de la obra.
 - **Sensaciones:** lo que la obra hace sentir al usuario, según sus propias palabras.
 
-El vocabulario concreto está pendiente de acordar. Las plantillas mantienen `tags: []` sin etiquetas predefinidas.
+Comenzaremos por etiquetas de género. Los temas y las sensaciones se añadirán al comentar cada obra con el usuario. El vocabulario inicial de géneros está pendiente de concretar; las plantillas mantienen `tags: []` sin etiquetas predefinidas.
 
 ## Agregar una obra
 

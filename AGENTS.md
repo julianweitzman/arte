@@ -49,7 +49,7 @@
 
 ## Metadatos y etiquetas
 
-- El frontmatter de ambas plantillas contiene solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`; omite los campos separados de modalidad, género temático, técnica, soporte/materiales y dimensiones. Incluye `tags: []`; las etiquetas se limitan a temáticas, géneros y sensaciones. Escribirlas sueltas, sin prefijos ni jerarquías (por ejemplo, `muerte`, `retrato`, `inquietud`; no `tema/muerte`). El vocabulario concreto sigue pendiente de acordar. Las sensaciones deben partir de lo que exprese el usuario, sin atribuirle emociones automáticamente.
+- El frontmatter de ambas plantillas contiene solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`; omite los campos separados de modalidad, género temático, técnica, soporte/materiales y dimensiones. Incluye `tags: []`; las etiquetas se limitan a temáticas, géneros y sensaciones. Escribirlas sueltas, sin prefijos ni jerarquías (por ejemplo, `muerte`, `retrato`, `inquietud`; no `tema/muerte`). Se acordó comenzar por géneros y añadir temas y sensaciones al comentar cada obra con el usuario; el vocabulario inicial de géneros sigue pendiente de concretar. Las sensaciones deben partir de lo que exprese el usuario, sin atribuirle emociones automáticamente.
 
 ## Estado de la investigación
 
