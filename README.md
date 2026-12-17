@@ -4,11 +4,11 @@ Colección de artes prácticas organizada en pintura y escultura, con fichas par
 
 ## Obras
 
-Las fichas reúnen datos documentados, descripción y análisis visual. La segunda obra está identificada con fuentes de galería; la primera conserva su título por confirmar porque las denominaciones de internet no pudieron corroborarse en una fuente primaria. En la primera, una reproducción coincidente circulaba ya en junio de 2013; «The Nature of Fear» también es parte del título de un artículo de 2017 sobre varias obras y no basta para identificarla. Cada ficha detalla los límites de la investigación del 17 de diciembre de 2026. Ambas siguen el formato básico de las plantillas, con metadatos, imagen, historia y contexto, y una sección de opinión reservada al usuario.
+Las fichas reúnen datos documentados y contexto, con una sección de opinión reservada al usuario. La selección de Scene360 se agrupa en un solo archivo: incluye sus siete pinturas y dos obras relacionadas por una exposición compartida. Cada ficha indica sus fuentes y los datos pendientes.
 
-| Obra | Archivo |
+| Obra o conjunto | Archivo |
 | --- | --- |
-| [Título por confirmar · 01](obras/01-nature-of-fear.md) | [Imagen](files/01-nature-of-fear.jpg) |
+| [The Nature of Fear — selección de Nicola Samorì (9 pinturas)](obras/01-nature-of-fear.md) | [Imagen original local](files/01-nature-of-fear.jpg) y reproducciones externas en la ficha |
 | [june 27 (crowned) — Nicola Samorì, 2014](obras/june-27-crowned.md) | [Imagen](files/june-27-crowned.jpg) |
 
 ## Plantillas

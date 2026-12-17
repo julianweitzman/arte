@@ -53,7 +53,8 @@
 
 ## Estado de la investigación
 
-- Estado de la investigación (2026-12-17): `june-27-crowned` corresponde a *june 27 (crowned)*, Nicola Samorì, 2014, óleo sobre cobre, 120 × 100 cm, documentada por gallery rosenfeld. En `01-nature-of-fear`, autoría atribuida por fuentes secundarias y título sin corroboración primaria; reproducción coincidente publicada en ARTBURGAC en junio de 2013. «The Nature of Fear» también encabeza un artículo de Scene360 de 2017 sobre varias obras y no acredita el título ni la fecha de esta composición. La imagen y la ficha de la obra identificada usan el nombre base `june-27-crowned`; `01-nature-of-fear` conserva su identificador hasta verificar el título.
+- Estado de la investigación (2026-12-17): `june-27-crowned` corresponde a *june 27 (crowned)*, Nicola Samorì, 2014, documentada por gallery rosenfeld. `01-nature-of-fear.md` reúne las siete pinturas de Scene360 y dos ampliaciones de *L’Age Mur*. Scene360 identifica la imagen local como *L’Occhio Occidentale*; falta corroborar sus datos en una ficha primaria. El archivo de imagen conserva su identificador original. La recopilación distingue los títulos editoriales de las series del artista y detalla las fuentes y limitaciones de cada pintura.
+- Por petición del usuario, agrupar el conjunto de Scene360 en una sola ficha, con las imágenes y los datos de cada obra dentro de «Historia y contexto». Se pueden incorporar ampliaciones con relación documentada, indicando cuáles no pertenecen a la selección original.
 
 ## Registro de trabajo
 
