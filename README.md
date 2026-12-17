@@ -15,9 +15,9 @@ Las fichas reúnen datos documentados y contexto, con una sección de opinión r
 
 [Plan de Arquitectura visionaria](registro.md#plan-de-notas-de-arquitectura-visionaria): 12 imágenes en `files/`, con el mismo plan de investigación y redacción en una sección para cada archivo.
 
-- [Plan de Pintura académica](registro.md#plan-de-notas-de-pintura-academica): 83 imágenes.
-- [Plan de Pintura romántica](registro.md#plan-de-notas-de-pintura-romantica): 25 imágenes.
-- [Plan de Pintura simbólica](registro.md#plan-de-notas-de-pintura-simbolica): 10 imágenes.
+- [Plan de Pintura académica](registro.md#plan-de-notas-de-pintura-académica): 83 imágenes.
+- [Plan de Pintura romántica](registro.md#plan-de-notas-de-pintura-romántica): 25 imágenes.
+- [Plan de Pintura simbólica](registro.md#plan-de-notas-de-pintura-simbólica): 10 imágenes.
 
 ## Plantillas
 
