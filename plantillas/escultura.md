@@ -5,9 +5,7 @@ fecha:
 categoria: escultura
 modalidad:
 genero_tematico:
-tecnica:
-materiales:
-dimensiones:
+tags: []
 ---
 
 # [Título de la obra]

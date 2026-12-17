@@ -5,9 +5,7 @@ fecha:
 categoria: pintura
 modalidad:
 genero_tematico:
-tecnica:
-soporte:
-dimensiones:
+tags: []
 ---
 
 # [Título de la obra]
