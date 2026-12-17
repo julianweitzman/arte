@@ -8,7 +8,7 @@ tags: [arquitectonico]
 
 # Vue intérieure de la nouvelle salle projetée pour l’agrandissement de la bibliothèque du Roi
 
-![Interior de una biblioteca monumental, con bóveda de cañón, estanterías escalonadas y pequeñas figuras humanas.](../files/-qYQ9gV4oi8SQltXOU1fay-VNNTeVAXnCVTFIXAZ8aS6ZDbP4VdAtq5_OxfY6kZpuX45HErNenpu9QkCh2MjtmMoCRHrrOEzkdcaRtx_fp6qN5NmqFHxvJk9uGTvuZXoQrOk_KHBmYJfcuyPklGG7trCRZMfNNPvWV8OsWCHeCdIJZ10-wo2o6azIwela1fu.jpeg)
+![Interior de una biblioteca monumental, con bóveda de cañón, estanterías escalonadas y pequeñas figuras humanas.](../files/vue-interieure-de-la-nouvelle-salle-projetee-pour-lagrandissement-de-la-bibliotheque-du-roi.jpeg)
 
 ## Historia y contexto
 

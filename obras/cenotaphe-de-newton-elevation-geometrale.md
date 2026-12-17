@@ -8,7 +8,7 @@ tags: [arquitectonico]
 
 # Cénotaphe de Newton — élévation géométrale
 
-![Alzado frontal de un cenotafio esférico rodeado de terrazas escalonadas y alineaciones de árboles.](../files/BIbZvSrfKNnL8Aj9EBRfJFeZyaz_H76JHIN93y67qTfhUuo0Z0wtrmJmc4SXiUIWuD54PCH28iU7hpUO2OTyZI0nJxFNQHoL_QXX5CtoNVuuPV_5DaEzr1EFgRrsnMyGYVQK9wcQRYlqZOkvQUIctJ3d1waIVQ5GpcYGL-fnTL_N3Jrk9mOztbBzkbkeEydf.jpeg)
+![Alzado frontal de un cenotafio esférico rodeado de terrazas escalonadas y alineaciones de árboles.](../files/cenotaphe-de-newton-elevation-geometrale.jpeg)
 
 ## Historia y contexto
 

@@ -8,7 +8,7 @@ tags: [arquitectonico]
 
 # Projet de Cénotaphe à Newton : coupe transversale
 
-![Sección de una esfera monumental con una esfera armilar luminosa suspendida en el centro y cielo oscuro al exterior.](../files/HfO1sV-VXvw3GUuidSe2KaIVsI6rAcxTi6D9FzkguVVnxgYL4ENXLPAvY6XB14X-qDCQZeacuwkP0Q8mAa6zjYy8XCtqeyMnkUDv1Sm5m6o_eUi1ZkAjgdPcdKIhNS-bhobPy7ui9Yfw__AdqxLkHFaCESKU5bazK3Ikvf7-XfWH5ujiVNyT2n3sL2JhO3FF.jpeg)
+![Sección de una esfera monumental con una esfera armilar luminosa suspendida en el centro y cielo oscuro al exterior.](../files/projet-de-cenotaphe-a-newton-coupe-transversale.jpeg)
 
 ## Historia y contexto
 

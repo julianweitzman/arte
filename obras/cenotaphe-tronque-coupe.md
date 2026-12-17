@@ -8,7 +8,7 @@ tags: [arquitectonico]
 
 # Cénotaphe Tronqué — coupe
 
-![Sección de un cenotafio con envolvente troncocónica, una gran cavidad superior y un recinto abovedado con arcadas en la base.](../files/G66xQGS4Ta7bCMss8T5WrqwT19Vw_hef2E96mItJnk0wPoFJ-Dp5jS7UjUmSoKOs4WuqW4nDfkzyMxKw34oYtRUykig_fi9lJgJc3RH-KmnzwyrOm6nMTfw1AFpCL4ypKKcJKCbusJZ8CsIz69w_t40BU4n01jvkkM2CthoOeAYgZw6d6RX3uRz4Wu6jtpq8.jpeg)
+![Sección de un cenotafio con envolvente troncocónica, una gran cavidad superior y un recinto abovedado con arcadas en la base.](../files/cenotaphe-tronque-coupe.jpeg)
 
 ## Historia y contexto
 

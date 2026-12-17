@@ -4,31 +4,31 @@
 
 ### Plan de notas de Arquitectura visionaria
 
-Las 12 imágenes están en `files/` con sus nombres originales. «Arquitectura visionaria» designa el conjunto de trabajo, sin acreditar títulos, autorías ni una serie artística. Los auxiliares `:Zone.Identifier` se eliminaron; no requieren notas propias.
+Las 12 imágenes están en `files/`; los archivos 01–04 usan nombres basados en sus títulos documentados y los demás conservan sus identificadores originales. «Arquitectura visionaria» designa el conjunto de trabajo, sin acreditar títulos, autorías ni una serie artística. Los auxiliares `:Zone.Identifier` se eliminaron; no requieren notas propias.
 
 Se han redactado las fichas de los archivos 01–05; sus limitaciones documentales se detallan en cada pendiente y en «Estado de la investigación» de `AGENTS.md`. Los archivos 06–12 conservan el plan de investigación y redacción. No se encontraron duplicados binarios; falta comprobar si hay distintas reproducciones de una misma obra.
 
 Usar la plantilla de pintura para pinturas, dibujos o grabados de tema arquitectónico. No catalogar edificios ni proyectos arquitectónicos como categoría independiente; si una imagen queda fuera del alcance de la colección, registrarlo antes de crear su ficha.
 
-#### Archivo 01 — `-qYQ9gV4oi8S…`
+#### Archivo 01 — `vue-interieure-de-la-nouvelle-salle-projetee-pour-lagrandissement-de-la-bibliotheque-du-roi`
 
-- [x] Revisar la imagen y crear su [ficha](<obras/-qYQ9gV4oi8SQltXOU1fay-VNNTeVAXnCVTFIXAZ8aS6ZDbP4VdAtq5_OxfY6kZpuX45HErNenpu9QkCh2MjtmMoCRHrrOEzkdcaRtx_fp6qN5NmqFHxvJk9uGTvuZXoQrOk_KHBmYJfcuyPklGG7trCRZMfNNPvWV8OsWCHeCdIJZ10-wo2o6azIwela1fu.md>), con contexto, citas, etiqueta `arquitectonico` y «Opinión» vacía.
+- [x] Revisar la imagen y crear su [ficha](<obras/vue-interieure-de-la-nouvelle-salle-projetee-pour-lagrandissement-de-la-bibliotheque-du-roi.md>), con contexto, citas, etiqueta `arquitectonico` y «Opinión» vacía.
 - [x] Conservar el original e incorporar la ficha al índice.
 
-#### Archivo 02 — `BIbZvSrfKNnL…`
+#### Archivo 02 — `cenotaphe-de-newton-elevation-geometrale`
 
-- [x] Revisar la imagen y crear su [ficha](<obras/BIbZvSrfKNnL8Aj9EBRfJFeZyaz_H76JHIN93y67qTfhUuo0Z0wtrmJmc4SXiUIWuD54PCH28iU7hpUO2OTyZI0nJxFNQHoL_QXX5CtoNVuuPV_5DaEzr1EFgRrsnMyGYVQK9wcQRYlqZOkvQUIctJ3d1waIVQ5GpcYGL-fnTL_N3Jrk9mOztbBzkbkeEydf.md>), con contexto, citas, etiqueta `arquitectonico` y «Opinión» vacía.
+- [x] Revisar la imagen y crear su [ficha](<obras/cenotaphe-de-newton-elevation-geometrale.md>), con contexto, citas, etiqueta `arquitectonico` y «Opinión» vacía.
 - [x] Conservar el original e incorporar la ficha al índice.
 
-#### Archivo 03 — `G66xQGS4Ta7b…`
+#### Archivo 03 — `cenotaphe-tronque-coupe`
 
-- [x] Revisar la imagen y crear su [ficha](<obras/G66xQGS4Ta7bCMss8T5WrqwT19Vw_hef2E96mItJnk0wPoFJ-Dp5jS7UjUmSoKOs4WuqW4nDfkzyMxKw34oYtRUykig_fi9lJgJc3RH-KmnzwyrOm6nMTfw1AFpCL4ypKKcJKCbusJZ8CsIz69w_t40BU4n01jvkkM2CthoOeAYgZw6d6RX3uRz4Wu6jtpq8.md>), con contexto, citas, etiqueta `arquitectonico` y «Opinión» vacía.
+- [x] Revisar la imagen y crear su [ficha](<obras/cenotaphe-tronque-coupe.md>), con contexto, citas, etiqueta `arquitectonico` y «Opinión» vacía.
 - [x] Conservar el original e incorporar la ficha al índice.
 - [ ] Corroborar en la reproducción primaria de la BnF la correspondencia exacta con la lámina 21 del proyecto 16; se conserva el título utilizado por Liang Shui.
 
-#### Archivo 04 — `HfO1sV-VXvw3…`
+#### Archivo 04 — `projet-de-cenotaphe-a-newton-coupe-transversale`
 
-- [x] Revisar la imagen y crear su [ficha](<obras/HfO1sV-VXvw3GUuidSe2KaIVsI6rAcxTi6D9FzkguVVnxgYL4ENXLPAvY6XB14X-qDCQZeacuwkP0Q8mAa6zjYy8XCtqeyMnkUDv1Sm5m6o_eUi1ZkAjgdPcdKIhNS-bhobPy7ui9Yfw__AdqxLkHFaCESKU5bazK3Ikvf7-XfWH5ujiVNyT2n3sL2JhO3FF.md>), con contexto, citas, etiqueta `arquitectonico` y «Opinión» vacía.
+- [x] Revisar la imagen y crear su [ficha](<obras/projet-de-cenotaphe-a-newton-coupe-transversale.md>), con contexto, citas, etiqueta `arquitectonico` y «Opinión» vacía.
 - [x] Conservar el original e incorporar la ficha al índice.
 
 #### Archivo 05 — `MbWnWBmAgkQj…`
@@ -1961,3 +1961,5 @@ Identificador: `ShKOuhW_fq5FATur8dcaDNJQs0TzmHEOFLEnD4ncIbl8OeyRmszMkL4zCvrjC27a
 - 2026-12-17: Eliminados, por indicación del usuario, los tres ZIP ya extraídos y sus tres auxiliares `:Zone.Identifier`. Verificado nuevamente que las 118 imágenes de `files/` coinciden con el contenido de los ZIP antes de borrarlos. Actualizado el estado de los planes; conservado el historial.
 
 - 2026-12-17: Ejecutado el plan de los archivos 01–05 de Arquitectura visionaria: creadas cinco fichas de dibujos, cotejadas reproducciones documentales, añadido contexto con citas y actualizado el índice. Conservados los originales y sus nombres. Pendientes la comprobación primaria de la lámina del archivo 03 y la identificación exacta del archivo 05; los datos no confirmados se mantienen abiertos.
+
+- 2026-12-17: Renombradas por petición del usuario las imágenes y fichas de los archivos 01–04 de Arquitectura visionaria según sus títulos documentados, con el mismo nombre base en minúsculas y guiones. Actualizados todos los enlaces y verificada la integridad de las imágenes mediante SHA-256. El archivo 05 conserva su identificador hasta confirmar el título; continúa pendiente la corroboración primaria de la lámina del archivo 03.
