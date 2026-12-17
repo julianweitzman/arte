@@ -12,6 +12,4 @@ tags: []
 
 ## Historia y contexto
 
-
 ## Opinión
-
