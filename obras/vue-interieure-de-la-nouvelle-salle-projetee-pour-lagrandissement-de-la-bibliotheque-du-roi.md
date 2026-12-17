@@ -3,7 +3,7 @@ titulo: "Vue intérieure de la nouvelle salle projetée pour l’agrandissement 
 autoria: "Étienne-Louis Boullée"
 fecha: "1785–1788"
 categoria: "pintura"
-tags: [arquitectonico]
+tags: [arquitectonico, arquitectura-visionaria]
 ---
 
 # Vue intérieure de la nouvelle salle projetée pour l’agrandissement de la bibliothèque du Roi

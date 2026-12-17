@@ -3,7 +3,7 @@ titulo: "The Science Center"
 autoria: "Hugh Ferriss"
 fecha: "1929 (publicación)"
 categoria: "pintura"
-tags: [arquitectonico]
+tags: [arquitectonico, arquitectura-visionaria]
 ---
 
 # The Science Center

@@ -1911,3 +1911,5 @@ Identificador: `ShKOuhW_fq5FATur8dcaDNJQs0TzmHEOFLEnD4ncIbl8OeyRmszMkL4zCvrjC27a
 - 2026-12-17: Completadas con tres subagentes la investigación y las fichas de Arquitectura visionaria 06–12: cinco dibujos de Boullée y dos ilustraciones de Hugh Ferriss. Cotejadas las reproducciones de BnF, NGA, Clark, publicaciones académicas y el ejemplar de 1929 de *The Metropolis of Tomorrow*. Renombradas las siete imágenes y fichas por sus títulos documentados y actualizado el índice. Resueltos además los pendientes 03 (proyecto 15, lámina 14) y 05 (proyecto 15, lámina 13); corregidos sus títulos y nombres. Conservadas todas las imágenes, verificadas mediante SHA-256, y revisados enlaces, metadatos y diff.
 
 - 2026-12-17: Ajustada la descripción alternativa de *Coupe du Cénotaphe* para distinguir la envolvente piramidal exterior del vacío interior de perfil cónico.
+
+- 2026-12-17: Añadida por indicación del usuario la etiqueta `arquitectura-visionaria` a las doce fichas del conjunto, conservando `arquitectonico`. Incorporada al vocabulario acordado en README y AGENTS.

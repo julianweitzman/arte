@@ -3,7 +3,7 @@ titulo: "The Business Center"
 autoria: "Hugh Ferriss"
 fecha: "1929 (publicación)"
 categoria: "pintura"
-tags: [arquitectonico]
+tags: [arquitectonico, arquitectura-visionaria]
 ---
 
 # The Business Center

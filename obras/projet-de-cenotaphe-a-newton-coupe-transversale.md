@@ -3,7 +3,7 @@ titulo: "Projet de Cénotaphe à Newton : coupe transversale"
 autoria: "Étienne-Louis Boullée"
 fecha: "1784"
 categoria: "pintura"
-tags: [arquitectonico]
+tags: [arquitectonico, arquitectura-visionaria]
 ---
 
 # Projet de Cénotaphe à Newton : coupe transversale

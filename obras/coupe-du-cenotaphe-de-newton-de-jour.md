@@ -3,7 +3,7 @@ titulo: "Coupe du Cénotaphe de Newton : de jour"
 autoria: "Étienne-Louis Boullée"
 fecha: "1784"
 categoria: "pintura"
-tags: [arquitectonico]
+tags: [arquitectonico, arquitectura-visionaria]
 ---
 
 # Coupe du Cénotaphe de Newton : de jour

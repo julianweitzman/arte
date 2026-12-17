@@ -3,7 +3,7 @@ titulo: "Cénotaphe de Newton — élévation géométrale"
 autoria: "Étienne-Louis Boullée"
 fecha: "1784"
 categoria: "pintura"
-tags: [arquitectonico]
+tags: [arquitectonico, arquitectura-visionaria]
 ---
 
 # Cénotaphe de Newton — élévation géométrale

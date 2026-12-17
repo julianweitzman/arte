@@ -3,7 +3,7 @@ titulo: "Coupe du Cénotaphe"
 autoria: "Étienne-Louis Boullée"
 fecha: "Entre 1781 y 1793"
 categoria: "pintura"
-tags: [arquitectonico]
+tags: [arquitectonico, arquitectura-visionaria]
 ---
 
 # Coupe du Cénotaphe

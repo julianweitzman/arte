@@ -3,7 +3,7 @@ titulo: "Perspective View of the Interior of a Metropolitan Church"
 autoria: "Étienne-Louis Boullée"
 fecha: "1780–1781"
 categoria: "pintura"
-tags: [arquitectonico]
+tags: [arquitectonico, arquitectura-visionaria]
 ---
 
 # Perspective View of the Interior of a Metropolitan Church

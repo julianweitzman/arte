@@ -3,7 +3,7 @@ titulo: "Vue intérieure d’un Museum prise au niveau du Temple de la Renomée"
 autoria: "Étienne-Louis Boullée"
 fecha: "1783"
 categoria: "pintura"
-tags: [arquitectonico]
+tags: [arquitectonico, arquitectura-visionaria]
 ---
 
 # Vue intérieure d’un Museum prise au niveau du Temple de la Renomée
