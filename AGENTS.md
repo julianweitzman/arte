@@ -7,7 +7,7 @@
 - Conservar los archivos originales. No editar, reemplazar ni renombrar imágenes existentes salvo petición del usuario.
 - Usar nombres de archivo en minúsculas, con guiones. Para las fichas de imágenes existentes, conservar el mismo nombre base que el archivo.
 - No inferir autoría, fecha, técnica, licencia ni procedencia a partir de la apariencia de una imagen. Indicar «Por confirmar» cuando falten datos y registrar fuentes cuando se incorporen.
-- Distinguir descripción observable, contexto documentado y análisis personal. Los títulos derivados de nombres de archivo son provisionales.
+- Distinguir descripción observable, contexto documentado y análisis personal. Usar el título real de la obra en el encabezado y en el índice; nunca deducirlo del nombre de la imagen. Si se desconoce, indicar «Título por confirmar» (no «Sin título», salvo que ese sea el título documentado). Los nombres de archivo son identificadores y no acreditan el título.
 - Las plantillas son fichas Markdown para documentar obras, no modelos visuales para generar imágenes. Adaptar sus campos al medio y omitir lo que no corresponda.
 - Antes de publicar, revisar el diff, los enlaces relativos y que solo se incluyan archivos del alcance de la tarea.
 - Limitar la colección a dos categorías principales: pintura y escultura. Pintura engloba dibujo, grabado y otras variantes, según la clasificación acordada con el usuario.

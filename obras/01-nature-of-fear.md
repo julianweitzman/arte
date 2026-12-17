@@ -1,6 +1,6 @@
-# Nature of Fear
+# Título por confirmar
 
-- **Título:** Provisional, derivado del nombre del archivo; por confirmar.
+- **Título:** Por confirmar
 - **Autoría:** Por confirmar
 - **Tipo de obra original:** Por confirmar
 - **Técnica y soporte:** Por confirmar
@@ -11,7 +11,7 @@
 
 ## Imagen
 
-![Reproducción de la obra identificada provisionalmente como Nature of Fear](../files/01-nature-of-fear.jpg)
+![Figura de rostro deformado con un brazo extendido sobre un fondo oscuro](../files/01-nature-of-fear.jpg)
 
 ## Contexto y fuentes
 

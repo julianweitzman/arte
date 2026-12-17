@@ -1,6 +1,6 @@
-# Crowned
+# Título por confirmar
 
-- **Título:** Provisional, derivado del nombre del archivo; por confirmar.
+- **Título:** Por confirmar
 - **Autoría:** Por confirmar
 - **Tipo de obra original:** Por confirmar
 - **Técnica y soporte:** Por confirmar
@@ -11,7 +11,7 @@
 
 ## Imagen
 
-![Reproducción de la obra identificada provisionalmente como Crowned](../files/02-crowned.jpg)
+![Figura con una corona de espinas y trazos claros que cubren el rostro sobre un fondo oscuro](../files/02-crowned.jpg)
 
 ## Contexto y fuentes
 
