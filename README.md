@@ -10,15 +10,22 @@ Las fichas reúnen datos documentados y contexto, con una sección de opinión r
 | --- | --- |
 | [Vue intérieure de la nouvelle salle projetée pour l’agrandissement de la bibliothèque du Roi](<obras/vue-interieure-de-la-nouvelle-salle-projetee-pour-lagrandissement-de-la-bibliotheque-du-roi.md>) | [Imagen](files/vue-interieure-de-la-nouvelle-salle-projetee-pour-lagrandissement-de-la-bibliotheque-du-roi.jpeg) |
 | [Cénotaphe de Newton — élévation géométrale](<obras/cenotaphe-de-newton-elevation-geometrale.md>) | [Imagen](files/cenotaphe-de-newton-elevation-geometrale.jpeg) |
-| [Cénotaphe Tronqué — coupe](<obras/cenotaphe-tronque-coupe.md>) | [Imagen](files/cenotaphe-tronque-coupe.jpeg) |
+| [Coupe du Cénotaphe](<obras/coupe-du-cenotaphe.md>) | [Imagen](files/coupe-du-cenotaphe.jpeg) |
 | [Projet de Cénotaphe à Newton : coupe transversale](<obras/projet-de-cenotaphe-a-newton-coupe-transversale.md>) | [Imagen](files/projet-de-cenotaphe-a-newton-coupe-transversale.jpeg) |
-| [Título por confirmar](<obras/MbWnWBmAgkQjsn82C6DniaHxdYc8txlB-Pj-eV0Wx-WtBAbYEp4qznKok1sA6OZ-3hwO3Ohs2QMmPlqDvJTt7FQt253GnSiPZasDtkKkZkJF5BsMN2o6xaroku2oSXcSVkN8Scm8tl34jAt6Wh0-ukuqxxiyA7J8yZxLpQs9NeDxtdgwMY-WuspYS8YzRdg0.md>) | [Imagen](files/MbWnWBmAgkQjsn82C6DniaHxdYc8txlB-Pj-eV0Wx-WtBAbYEp4qznKok1sA6OZ-3hwO3Ohs2QMmPlqDvJTt7FQt253GnSiPZasDtkKkZkJF5BsMN2o6xaroku2oSXcSVkN8Scm8tl34jAt6Wh0-ukuqxxiyA7J8yZxLpQs9NeDxtdgwMY-WuspYS8YzRdg0.jpeg) |
+| [Cénotaphe — élévation géométrale](<obras/cenotaphe-elevation-geometrale.md>) | [Imagen](files/cenotaphe-elevation-geometrale.jpeg) |
+| [Vue intérieure d’un Museum prise au niveau du Temple de la Renomée](obras/vue-interieure-dun-museum-prise-au-niveau-du-temple-de-la-renomee.md) | [Imagen](files/vue-interieure-dun-museum-prise-au-niveau-du-temple-de-la-renomee.jpeg) |
+| [Entrée d’un cimetière — élévation perspective](obras/entree-dun-cimetiere-elevation-perspective.md) | [Imagen](files/entree-dun-cimetiere-elevation-perspective.jpeg) |
+| [Perspective View of the Interior of a Metropolitan Church](obras/perspective-view-of-the-interior-of-a-metropolitan-church.md) | [Imagen](files/perspective-view-of-the-interior-of-a-metropolitan-church.jpeg) |
+| [Cénotaphe dans le genre égyptien : élévation perspective](obras/cenotaphe-dans-le-genre-egyptien-elevation-perspective.md) | [Imagen](files/cenotaphe-dans-le-genre-egyptien-elevation-perspective.jpeg) |
+| [Coupe du Cénotaphe de Newton : de jour](obras/coupe-du-cenotaphe-de-newton-de-jour.md) | [Imagen](files/coupe-du-cenotaphe-de-newton-de-jour.jpeg) |
+| [The Science Center](obras/the-science-center.md) | [Imagen](files/the-science-center.jpeg) |
+| [The Business Center](obras/the-business-center.md) | [Imagen](files/the-business-center.jpeg) |
 | [L’Occhio Occidental — Nicola Samorì](obras/l-occhio-occidental.md) | [Imagen](files/l-occhio-occidental.jpg) |
 | [june 27 (crowned) — Nicola Samorì, 2014](obras/june-27-crowned.md) | [Imagen](files/june-27-crowned.jpg) |
 
-## Notas por redactar
+## Planes de trabajo
 
-[Plan de Arquitectura visionaria](registro.md#plan-de-notas-de-arquitectura-visionaria): 12 imágenes en `files/`: cinco fichas redactadas, con dos comprobaciones documentales pendientes, y siete imágenes por investigar.
+[Plan de Arquitectura visionaria](registro.md#plan-de-notas-de-arquitectura-visionaria): 12 imágenes en `files/`: doce fichas redactadas, con títulos y autorías documentados. Las diferencias de datación entre fuentes constan en el estado de investigación.
 
 - [Plan de Pintura académica](registro.md#plan-de-notas-de-pintura-académica): 83 imágenes.
 - [Plan de Pintura romántica](registro.md#plan-de-notas-de-pintura-romántica): 25 imágenes.
