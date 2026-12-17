@@ -4,7 +4,7 @@
 
 ### Plan de notas de Arquitectura visionaria
 
-Las 12 imágenes están en `files/` con sus nombres originales. «Arquitectura visionaria» designa el conjunto de trabajo, sin acreditar títulos, autorías ni una serie artística. Se conservan también los 12 auxiliares `:Zone.Identifier`; estos no requieren notas propias.
+Las 12 imágenes están en `files/` con sus nombres originales. «Arquitectura visionaria» designa el conjunto de trabajo, sin acreditar títulos, autorías ni una serie artística. Los auxiliares `:Zone.Identifier` se eliminaron; no requieren notas propias.
 
 Cada sección contiene el mismo plan para una imagen. La investigación y las fichas quedan pendientes. No se encontraron duplicados binarios; falta comprobar si hay distintas reproducciones de una misma obra.
 
@@ -213,3 +213,5 @@ Identificador: `yPdDYjpG_-IEr8UbJgb9w2TOGP0e_0FF_VH0j_ZNh1bxD6h625qZkaPOZBsd0u_p
 - 2026-12-17: Trasladadas las 12 imágenes de `Arquitectura visionaria/` y sus 12 auxiliares `:Zone.Identifier` a `files/`, conservando nombres y contenido. Verificada la ausencia de duplicados binarios. Creado y enlazado un plan común con una sección por imagen; quedan pendientes la investigación y la redacción.
 
 - 2026-12-17: Integrado el plan completo de Arquitectura visionaria en «Pendiente» de este registro, con una sección por imagen. Eliminado el documento separado y actualizado el enlace del README.
+
+- 2026-12-17: Registrada la eliminación por el usuario de los 12 archivos auxiliares `:Zone.Identifier`. Conservadas las 12 imágenes y actualizado el plan para reflejar la eliminación.
