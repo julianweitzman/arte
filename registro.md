@@ -2,7 +2,7 @@
 
 ## Pendiente
 
-No hay tareas pendientes.
+- Investigar y redactar las 12 fichas de Arquitectura visionaria siguiendo el [plan por archivo](plan-arquitectura-visionaria.md).
 
 ## Realizado
 
@@ -23,3 +23,5 @@ No hay tareas pendientes.
 - 2026-12-17: Por indicación del usuario, limitada la ficha a *L’Occhio Occidental*, retiradas las otras ocho pinturas y renombrada la ficha a `obras/l-occhio-occidental.md`. Actualizados el índice y el estado de investigación; retirado del alcance el pendiente de la recopilación. Conservados la imagen original y el historial de trabajo.
 - 2026-12-17: Retirada del registro la tarea de verificar fecha, técnica y dimensiones de *L’Occhio Occidental*, por indicación del usuario.
 - 2026-12-17: Establecido el carácter formal de «Historia y contexto», centrado en la obra, su autor y su trasfondo histórico y artístico. Actualizadas las reglas, las plantillas y la guía del README; reescritas ambas fichas para retirar referencias a la conversación, al origen de las imágenes y a los procedimientos de identificación.
+
+- 2026-12-17: Trasladadas las 12 imágenes de `Arquitectura visionaria/` y sus 12 auxiliares `:Zone.Identifier` a `files/`, conservando nombres y contenido. Verificada la ausencia de duplicados binarios. Creado y enlazado un plan común con una sección por imagen; quedan pendientes la investigación y la redacción.

@@ -11,6 +11,10 @@ Las fichas reúnen datos documentados y contexto, con una sección de opinión r
 | [L’Occhio Occidental — Nicola Samorì](obras/l-occhio-occidental.md) | [Imagen](files/l-occhio-occidental.jpg) |
 | [june 27 (crowned) — Nicola Samorì, 2014](obras/june-27-crowned.md) | [Imagen](files/june-27-crowned.jpg) |
 
+## Notas por redactar
+
+[Plan de Arquitectura visionaria](plan-arquitectura-visionaria.md): 12 imágenes en `files/`, con el mismo plan de investigación y redacción en una sección para cada archivo.
+
 ## Plantillas
 
 Las fichas se organizan en dos categorías principales. Cada una admite subgéneros o modalidades; en esta colección, pintura engloba también dibujo, grabado y otras variantes.
