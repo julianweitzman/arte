@@ -8,7 +8,7 @@ tags: [religioso, arte-corporal]
 
 # june 27 (crowned)
 
-![Figura con corona de espinas, torso parcialmente descubierto y vara, con largas franjas claras que descienden desde el rostro](../files/02-crowned.jpg)
+![Figura con corona de espinas, torso parcialmente descubierto y vara, con largas franjas claras que descienden desde el rostro](../files/june-27-crowned.jpg)
 
 ## Historia y contexto
 

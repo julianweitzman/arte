@@ -14,7 +14,7 @@
 
 - Guardar archivos de las obras en `files/`, fichas en `obras/` y modelos reutilizables en `plantillas/`. Mantener el índice del README actualizado.
 - Conservar los archivos originales. No editar, reemplazar ni renombrar imágenes existentes salvo petición del usuario.
-- Usar nombres de archivo en minúsculas, con guiones. Para las fichas de imágenes existentes, conservar el mismo nombre base que el archivo.
+- Usar el título verificado de la obra como nombre base de sus archivos, en minúsculas, con guiones en lugar de espacios y sin paréntesis ni numeración inicial. La imagen y su ficha deben compartir el mismo nombre base. Si el título sigue sin confirmar, conservar el identificador existente hasta verificarlo.
 
 ## Categorías y modalidades
 
@@ -53,7 +53,7 @@
 
 ## Estado de la investigación
 
-- Estado de la investigación (2026-12-17): `02-crowned` corresponde a *june 27 (crowned)*, Nicola Samorì, 2014, óleo sobre cobre, 120 × 100 cm, documentada por gallery rosenfeld. En `01-nature-of-fear`, autoría atribuida por fuentes secundarias y título sin corroboración primaria. Mantener los nombres de archivo existentes.
+- Estado de la investigación (2026-12-17): `june-27-crowned` corresponde a *june 27 (crowned)*, Nicola Samorì, 2014, óleo sobre cobre, 120 × 100 cm, documentada por gallery rosenfeld. En `01-nature-of-fear`, autoría atribuida por fuentes secundarias y título sin corroboración primaria. La imagen y la ficha de la obra identificada usan el nombre base `june-27-crowned`; `01-nature-of-fear` conserva su identificador hasta verificar el título.
 
 ## Registro de trabajo
 

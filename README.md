@@ -9,7 +9,7 @@ Las fichas reúnen datos documentados, descripción y análisis visual. La segun
 | Obra | Archivo |
 | --- | --- |
 | [Título por confirmar · 01](obras/01-nature-of-fear.md) | [Imagen](files/01-nature-of-fear.jpg) |
-| [june 27 (crowned) — Nicola Samorì, 2014](obras/02-crowned.md) | [Imagen](files/02-crowned.jpg) |
+| [june 27 (crowned) — Nicola Samorì, 2014](obras/june-27-crowned.md) | [Imagen](files/june-27-crowned.jpg) |
 
 ## Plantillas
 
