@@ -61,4 +61,5 @@
 
 - Actualizar el [registro de trabajo](registro.md) al terminar cada tarea. Mantener los pendientes concretos y anotar el trabajo realizado con fecha y una descripción breve.
 - Marcar un pendiente como completado solo cuando se haya resuelto y registrar el resultado en «Realizado». Conservar las entradas anteriores para mantener el historial.
+- Guardar los planes de trabajo completos en `registro.md`, dentro de «Pendiente», con una sección por archivo cuando corresponda; no crear documentos separados para esos planes.
 - Registrar las tareas en ese archivo y las limitaciones documentales en «Estado de la investigación». Los metadatos desconocidos permanecen como «Por confirmar» en la ficha.

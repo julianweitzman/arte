@@ -13,7 +13,7 @@ Las fichas reúnen datos documentados y contexto, con una sección de opinión r
 
 ## Notas por redactar
 
-[Plan de Arquitectura visionaria](plan-arquitectura-visionaria.md): 12 imágenes en `files/`, con el mismo plan de investigación y redacción en una sección para cada archivo.
+[Plan de Arquitectura visionaria](registro.md#plan-de-notas-de-arquitectura-visionaria): 12 imágenes en `files/`, con el mismo plan de investigación y redacción en una sección para cada archivo.
 
 ## Plantillas
 
