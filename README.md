@@ -8,7 +8,7 @@ Las fichas reúnen datos documentados y contexto, con una sección de opinión r
 
 | Obra o conjunto | Archivo |
 | --- | --- |
-| [The Nature of Fear — selección de Nicola Samorì (9 pinturas)](obras/01-nature-of-fear.md) | [Imagen original local](files/01-nature-of-fear.jpg) y reproducciones externas en la ficha |
+| [The Nature of Fear — selección de Nicola Samorì (9 pinturas)](obras/01-nature-of-fear.md) | [Imagen original local](files/l-occhio-occidental.jpg) y reproducciones externas en la ficha |
 | [june 27 (crowned) — Nicola Samorì, 2014](obras/june-27-crowned.md) | [Imagen](files/june-27-crowned.jpg) |
 
 ## Plantillas
@@ -39,7 +39,7 @@ Comenzaremos por etiquetas de género. Los temas y las sensaciones se añadirán
 1. Guardar el archivo en `files/`, o usar un enlace externo si corresponde.
 2. Copiar la plantilla adecuada a `obras/` y darle un nombre en minúsculas con guiones. Si hay un archivo asociado, usar su mismo nombre base.
 3. Completar los metadatos del frontmatter YAML. Usar el título real en `titulo` y en el encabezado; si se desconoce, indicar «Título por confirmar». No deducirlo del nombre del archivo. Marcar los demás datos desconocidos como «Por confirmar» y omitir los campos que no correspondan. El campo `tags` es una lista de etiquetas; queda vacío (`[]`) hasta acordar cuáles usar.
-4. Insertar la imagen con un enlace relativo y una descripción alternativa útil, por ejemplo `![Descripción de la obra](../files/01-nature-of-fear.jpg)`. También se admite una imagen externa.
+4. Insertar la imagen con un enlace relativo y una descripción alternativa útil, por ejemplo `![Descripción de la obra](../files/l-occhio-occidental.jpg)`. También se admite una imagen externa.
 5. Completar «Historia y contexto» con información documentada y enlaces de respaldo. Reservar «Opinión» para las palabras o ideas del usuario. Eliminar las indicaciones entre corchetes al completar la ficha.
 6. Agregar la ficha al índice de obras de este README.
 

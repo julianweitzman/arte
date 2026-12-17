@@ -38,13 +38,13 @@ Scene360 identifica esta imagen como *Ligne Robuste*. [Artribune documenta una o
 
 El artículo aporta únicamente una descripción en el texto alternativo de la imagen, sin identificar su título. **Título, fecha, técnica y dimensiones: por confirmar.** La ausencia de título en esta publicación no demuestra que la obra se catalogue como *Sin título*.
 
-### L’Occhio Occidentale
+### L’Occhio Occidental
 
-![Figura de cabeza ahuecada y cuello alargado, una mano sobre el pecho y el otro brazo extendido, sobre un fondo oscuro](../files/01-nature-of-fear.jpg)
+![Figura de cabeza ahuecada y cuello alargado, una mano sobre el pecho y el otro brazo extendido, sobre un fondo oscuro](../files/l-occhio-occidental.jpg)
 
-Es la composición que motivó esta recopilación. El cotejo con la [reproducción cuadrada de Scene360](https://scene360.com/wp-content/uploads/2017/01/nicola-samori-03.jpg) confirma la coincidencia de cabeza, cuello, manos y paño; el archivo local tiene un encuadre horizontal diferente. Scene360 la identifica como *L’Occhio Occidentale*. [Artnet menciona una obra de ese título fechada en 2013](https://www.artnet.com/artists/nicol%C3%A0-samor%C3%AC/), pero falta una ficha primaria que vincule la reproducción con todos sus datos. **Título y fecha de catálogo, técnica y dimensiones: pendientes de corroboración primaria.**
+Es la composición que motivó esta recopilación. El cotejo con la [reproducción cuadrada de Scene360](https://scene360.com/wp-content/uploads/2017/01/nicola-samori-03.jpg) confirma la coincidencia de cabeza, cuello, manos y paño; el archivo local tiene un encuadre horizontal diferente. Scene360 la identifica como *L’Occhio Occidentale*. [Artnet menciona una obra de ese título fechada en 2013](https://www.artnet.com/artists/nicol%C3%A0-samor%C3%AC/), pero falta una ficha primaria que vincule la reproducción con todos sus datos. Se adopta el título **L’Occhio Occidental**, según la corrección del usuario. **Fecha de catálogo, técnica y dimensiones: pendientes de corroboración primaria.**
 
-La misma composición aparece en [ARTBURGAC, 4 de junio de 2013](https://artburgac.blogspot.com/2013/06/nicola-samori.html). Esa publicación documenta su circulación en esa fecha. «The Nature of Fear» es el encabezado del conjunto de Scene360, no el título individual que esa fuente asigna a esta imagen. Se conserva el nombre del archivo original mientras se completa su identificación primaria.
+La misma composición aparece en [ARTBURGAC, 4 de junio de 2013](https://artburgac.blogspot.com/2013/06/nicola-samori.html). Esa publicación documenta su circulación en esa fecha. «The Nature of Fear» es el encabezado del conjunto de Scene360, no el título individual que esa fuente asigna a esta imagen. La imagen local se conserva sin cambios de contenido, con el nombre `l-occhio-occidental.jpg`.
 
 ### Hans Holbein écorché (Estasi)
 
