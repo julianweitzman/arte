@@ -1,21 +1,44 @@
 # Pautas del repositorio
 
+## Propósito e idioma
+
 - Este repositorio guarda obras de artes prácticas y fichas para documentarlas. Escribir en español y conservar los títulos originales cuando se conozcan.
+
+## Flujo de trabajo
+
 - Trabajar exclusivamente en `main`. Al terminar cada tarea, revisar, hacer commit y subir los cambios a `origin/main`, según lo solicitado por el usuario.
 - Mantener este `AGENTS.md` actualizado con las decisiones y convenciones que acordemos durante el trabajo.
+- Antes de publicar, revisar el diff, los enlaces relativos y que solo se incluyan archivos del alcance de la tarea.
+
+## Archivos y organización
+
 - Guardar archivos de las obras en `files/`, fichas en `obras/` y modelos reutilizables en `plantillas/`. Mantener el índice del README actualizado.
 - Conservar los archivos originales. No editar, reemplazar ni renombrar imágenes existentes salvo petición del usuario.
 - Usar nombres de archivo en minúsculas, con guiones. Para las fichas de imágenes existentes, conservar el mismo nombre base que el archivo.
+
+## Categorías y modalidades
+
+- Limitar la colección a dos categorías principales: pintura y escultura. Pintura engloba dibujo, grabado y otras variantes, según la clasificación acordada con el usuario.
+- Incluir los cuadros arquitectónicos como género temático dentro de pintura. No catalogar edificios ni proyectos arquitectónicos como categoría independiente.
+- Registrar los subgéneros o modalidades mediante etiquetas, sin convertirlos automáticamente en categorías principales. Las plantillas base son `pintura.md` y `escultura.md`; ampliar sus variantes según las obras incorporadas.
+
+## Investigación y títulos
+
 - No inferir autoría, fecha, técnica, licencia ni procedencia a partir de la apariencia de una imagen. Indicar «Por confirmar» cuando falten datos y verificar los datos que se incorporen.
 - Distinguir descripción observable, contexto documentado y análisis personal. Usar el título real de la obra en el encabezado y en el índice; nunca deducirlo del nombre de la imagen. Si se desconoce, indicar «Título por confirmar» (no «Sin título», salvo que ese sea el título documentado). Los nombres de archivo son identificadores y no acreditan el título.
-- Las plantillas son fichas Markdown para documentar obras, no modelos visuales para generar imágenes. Adaptar sus campos al medio y omitir lo que no corresponda.
-- Antes de publicar, revisar el diff, los enlaces relativos y que solo se incluyan archivos del alcance de la tarea.
-- Limitar la colección a dos categorías principales: pintura y escultura. Pintura engloba dibujo, grabado y otras variantes, según la clasificación acordada con el usuario.
-- Registrar los subgéneros o modalidades mediante etiquetas, sin convertirlos automáticamente en categorías principales. Las plantillas base son `pintura.md` y `escultura.md`; ampliar sus variantes según las obras incorporadas.
-- Incluir los cuadros arquitectónicos como género temático dentro de pintura. No catalogar edificios ni proyectos arquitectónicos como categoría independiente.
 - Al investigar una obra, cotejar visualmente la reproducción con la fuente y priorizar fichas del artista, galerías, museos y catálogos. No confundir títulos o fechas de artículos con los de las obras ilustradas.
 - Verificar los datos con fuentes adecuadas e integrar los enlaces de respaldo en «Historia y contexto». Las plantillas omiten origen del archivo, derechos/licencia y una sección independiente de fuentes.
+
+## Formato de fichas y plantillas
+
+- Las plantillas son fichas Markdown para documentar obras, no modelos visuales para generar imágenes. Adaptar sus campos al medio y omitir lo que no corresponda.
 - Las plantillas de pintura y escultura usan un formato básico: metadatos en frontmatter YAML, título, imagen, «Historia y contexto» y «Opinión». No añadir secciones independientes de descripción, análisis técnico o pendientes. Las fichas existentes también siguen este formato.
 - Los modelos de `plantillas/` conservan campos vacíos para futuras obras; no son pendientes de investigación. En las fichas, indicar «Por confirmar» para los metadatos desconocidos y explicar las limitaciones relevantes en el contexto. Reservar «Opinión» para las palabras o ideas aportadas por el usuario; no completar esa sección con opiniones del asistente.
-- Estado de la investigación (2026-12-17): `02-crowned` corresponde a *june 27 (crowned)*, Nicola Samorì, 2014, óleo sobre cobre, 120 × 100 cm, documentada por gallery rosenfeld. En `01-nature-of-fear`, autoría atribuida por fuentes secundarias y título sin corroboración primaria. Mantener los nombres de archivo existentes.
+
+## Metadatos y etiquetas
+
 - El frontmatter de ambas plantillas contiene solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`; omite los campos separados de modalidad, género temático, técnica, soporte/materiales y dimensiones. Incluye `tags: []`; las etiquetas se limitan a temáticas, géneros y sensaciones. Escribirlas sueltas, sin prefijos ni jerarquías (por ejemplo, `muerte`, `retrato`, `inquietud`; no `tema/muerte`). El vocabulario concreto sigue pendiente de acordar. Las sensaciones deben partir de lo que exprese el usuario, sin atribuirle emociones automáticamente.
+
+## Estado de la investigación
+
+- Estado de la investigación (2026-12-17): `02-crowned` corresponde a *june 27 (crowned)*, Nicola Samorì, 2014, óleo sobre cobre, 120 × 100 cm, documentada por gallery rosenfeld. En `01-nature-of-fear`, autoría atribuida por fuentes secundarias y título sin corroboración primaria. Mantener los nombres de archivo existentes.
