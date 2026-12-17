@@ -1,37 +1,23 @@
+---
+titulo:
+autoria:
+fecha:
+categoria: pintura
+modalidad:
+genero_tematico:
+tecnica:
+soporte:
+dimensiones:
+---
+
 # [Título de la obra]
 
-- **Categoría:** Pintura
-- **Autoría:** Por confirmar
-- **Título original:** Por confirmar
-- **Fecha de creación:** Por confirmar
-- **Movimiento / período:** Por confirmar
-- **Ubicación o colección:** Por confirmar
+![Descripción de la obra](../files/nombre.jpg)
 
-## Datos específicos
+## Historia y contexto
 
-- **Subgénero / modalidad (pintura, dibujo, grabado, etc.):** Por confirmar
-- **Género temático (retrato, paisaje, naturaleza muerta, arquitectónico, etc.):** Por confirmar
-- **Técnica:** Por confirmar
-- **Soporte:** Por confirmar
-- **Dimensiones (alto × ancho, unidad):** Por confirmar
-- **Serie / edición:** Por confirmar
+[Datos históricos y contexto documentado de la obra. Integrar aquí los enlaces que respalden la información.]
 
-## Archivo o referencia
+## Mi interpretación y opinión
 
-[Agregar un enlace relativo al archivo en `../files/` o un enlace externo. Para imágenes: `![Descripción de la obra](../files/nombre.jpg)`.]
-
-## Descripción
-
-[Describir lo que se observa, lee o escucha, sin atribuir intenciones no documentadas.]
-
-## Contexto
-
-[Contexto histórico, cultural o biográfico. Acompañar los datos con fuentes.]
-
-## Análisis personal
-
-[Interpretación, recursos formales, sensaciones y motivos para guardar esta obra. Distinguir opiniones de datos documentados.]
-
-## Pendientes
-
-- [Datos por confirmar o preguntas para investigar.]
+[Mi lectura de la obra, qué me transmite y qué pienso de ella.]
