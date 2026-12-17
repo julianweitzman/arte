@@ -8,7 +8,7 @@ tags: [arquitectonico]
 
 # Coupe du Cénotaphe
 
-![Sección de un cenotafio con envolvente troncocónica, una gran cavidad superior y un recinto abovedado con arcadas en la base.](../files/coupe-du-cenotaphe.jpeg)
+![Sección de un cenotafio con envolvente piramidal, una gran cavidad superior y un recinto abovedado con arcadas en la base.](../files/coupe-du-cenotaphe.jpeg)
 
 ## Historia y contexto
 
