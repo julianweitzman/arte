@@ -24,6 +24,16 @@ Los cuadros arquitectónicos se documentan con la plantilla de pintura, indicand
 
 Los ejemplos son orientativos: completar el campo de subgénero según la obra y ampliar las variantes a medida que crezca la colección.
 
+## Etiquetas
+
+El campo `tags` del frontmatter reúne etiquetas de tres grupos:
+
+- **Temáticas:** asuntos presentes en la obra.
+- **Géneros:** géneros artísticos o temáticos de la obra.
+- **Sensaciones:** lo que la obra hace sentir al usuario, según sus propias palabras.
+
+El vocabulario concreto está pendiente de acordar. Las plantillas mantienen `tags: []` sin etiquetas predefinidas.
+
 ## Agregar una obra
 
 1. Guardar el archivo en `files/`, o usar un enlace externo si corresponde.
