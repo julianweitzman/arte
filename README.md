@@ -4,12 +4,12 @@ Colección de artes prácticas organizada en pintura y escultura, con fichas par
 
 ## Obras
 
-El índice debe mostrar el título real de cada obra, independientemente del nombre de la imagen. Los títulos de las dos obras actuales están pendientes de confirmar; sus números permiten distinguir las fichas.
+Las fichas reúnen datos documentados, descripción y análisis visual. La segunda obra está identificada con fuentes de galería; la primera conserva su título por confirmar porque las denominaciones de internet no pudieron corroborarse en una fuente primaria. Cada ficha detalla los límites de la investigación del 17 de diciembre de 2026.
 
 | Obra | Archivo |
 | --- | --- |
 | [Título por confirmar · 01](obras/01-nature-of-fear.md) | [Imagen](files/01-nature-of-fear.jpg) |
-| [Título por confirmar · 02](obras/02-crowned.md) | [Imagen](files/02-crowned.jpg) |
+| [june 27 (crowned) — Nicola Samorì, 2014](obras/02-crowned.md) | [Imagen](files/02-crowned.jpg) |
 
 ## Plantillas
 
