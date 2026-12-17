@@ -4,7 +4,7 @@ Colección de artes prácticas organizada en pintura y escultura, con fichas par
 
 ## Obras
 
-Las fichas reúnen datos documentados, descripción y análisis visual. La segunda obra está identificada con fuentes de galería; la primera conserva su título por confirmar porque las denominaciones de internet no pudieron corroborarse en una fuente primaria. Cada ficha detalla los límites de la investigación del 17 de diciembre de 2026.
+Las fichas reúnen datos documentados, descripción y análisis visual. La segunda obra está identificada con fuentes de galería; la primera conserva su título por confirmar porque las denominaciones de internet no pudieron corroborarse en una fuente primaria. Cada ficha detalla los límites de la investigación del 17 de diciembre de 2026. Ambas siguen el formato básico de las plantillas, con metadatos, imagen, historia y contexto, y una sección de opinión reservada al usuario.
 
 | Obra | Archivo |
 | --- | --- |
