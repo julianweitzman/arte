@@ -4,11 +4,11 @@ Colección de artes prácticas organizada en pintura y escultura, con fichas par
 
 ## Obras
 
-Las fichas reúnen datos documentados y contexto, con una sección de opinión reservada al usuario. La selección de Scene360 se agrupa en un solo archivo: incluye sus siete pinturas y dos obras relacionadas por una exposición compartida. Cada ficha indica sus fuentes y los datos pendientes.
+Las fichas reúnen datos documentados y contexto, con una sección de opinión reservada al usuario. Cada ficha está dedicada a una obra e indica sus fuentes y los datos pendientes.
 
-| Obra o conjunto | Archivo |
+| Obra | Archivo |
 | --- | --- |
-| [The Nature of Fear — selección de Nicola Samorì (9 pinturas)](obras/01-nature-of-fear.md) | [Imagen original local](files/l-occhio-occidental.jpg) y reproducciones externas en la ficha |
+| [L’Occhio Occidental — Nicola Samorì](obras/l-occhio-occidental.md) | [Imagen](files/l-occhio-occidental.jpg) |
 | [june 27 (crowned) — Nicola Samorì, 2014](obras/june-27-crowned.md) | [Imagen](files/june-27-crowned.jpg) |
 
 ## Plantillas

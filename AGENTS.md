@@ -53,8 +53,8 @@
 
 ## Estado de la investigación
 
-- Estado de la investigación (2026-12-17): `june-27-crowned` corresponde a *june 27 (crowned)*, Nicola Samorì, 2014, documentada por gallery rosenfeld. `01-nature-of-fear.md` reúne las siete pinturas de Scene360 y dos ampliaciones de *L’Age Mur*. La imagen aportada por el usuario se registra como *L’Occhio Occidental*, según su corrección, y se guarda en `files/l-occhio-occidental.jpg`; Scene360 utiliza la grafía *L’Occhio Occidentale*. Quedan pendientes fecha, técnica y dimensiones. La ficha conjunta conserva su nombre de archivo para reunir la selección. La recopilación distingue los títulos editoriales de las series del artista y detalla las fuentes y limitaciones de cada pintura.
-- Por petición del usuario, agrupar el conjunto de Scene360 en una sola ficha, con las imágenes y los datos de cada obra dentro de «Historia y contexto». Se pueden incorporar ampliaciones con relación documentada, indicando cuáles no pertenecen a la selección original.
+- Estado de la investigación (2026-12-17): `june-27-crowned` corresponde a *june 27 (crowned)*, Nicola Samorì, 2014, documentada por gallery rosenfeld. La imagen aportada por el usuario se registra como *L’Occhio Occidental* y su imagen y ficha comparten el nombre base `l-occhio-occidental`; Scene360 utiliza la grafía *L’Occhio Occidentale*. Quedan pendientes fecha, técnica y dimensiones.
+- Por indicación del usuario, la ficha de *L’Occhio Occidental* trata únicamente esa obra. Se retiró la recopilación de Scene360 y sus ampliaciones.
 
 ## Registro de trabajo
 
