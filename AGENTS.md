@@ -22,6 +22,18 @@
 - Incluir los cuadros arquitectónicos como género temático dentro de pintura. No catalogar edificios ni proyectos arquitectónicos como categoría independiente.
 - Registrar los subgéneros o modalidades mediante etiquetas, sin convertirlos automáticamente en categorías principales. Las plantillas base son `pintura.md` y `escultura.md`; ampliar sus variantes según las obras incorporadas.
 
+## Ingreso de obras
+
+1. Revisar si la obra o su imagen ya están en la colección para evitar duplicados.
+2. Conservar el original en `files/` o utilizar un enlace externo cuando corresponda. Respetar los nombres de las imágenes existentes.
+3. Elegir la plantilla de pintura o escultura y crear la ficha en `obras/`. Si existe una imagen local, usar su mismo nombre base.
+4. Investigar la obra siguiendo las pautas de «Investigación y títulos» y cotejar visualmente la imagen con las fuentes consultadas.
+5. Completar el frontmatter, el título y «Historia y contexto» con los datos verificados. Marcar los datos desconocidos como «Por confirmar» y el título desconocido como «Título por confirmar».
+6. Insertar la imagen con un enlace relativo si es local y una descripción alternativa útil. Incorporar los enlaces de respaldo en «Historia y contexto».
+7. Añadir únicamente etiquetas acordadas y reservar «Opinión» para los aportes del usuario. Dejar esos campos vacíos cuando no haya contenido que incorporar.
+8. Actualizar el índice del README y el registro de trabajo de este archivo, indicando lo incorporado y las cuestiones que sigan pendientes.
+9. Revisar la coherencia de la ficha, los enlaces y el diff antes de hacer commit y publicar en `origin/main`.
+
 ## Investigación y títulos
 
 - No inferir autoría, fecha, técnica, licencia ni procedencia a partir de la apariencia de una imagen. Indicar «Por confirmar» cuando falten datos y verificar los datos que se incorporen.
@@ -42,3 +54,22 @@
 ## Estado de la investigación
 
 - Estado de la investigación (2026-12-17): `02-crowned` corresponde a *june 27 (crowned)*, Nicola Samorì, 2014, óleo sobre cobre, 120 × 100 cm, documentada por gallery rosenfeld. En `01-nature-of-fear`, autoría atribuida por fuentes secundarias y título sin corroboración primaria. Mantener los nombres de archivo existentes.
+
+## Registro de trabajo
+
+- Actualizar este registro al terminar cada tarea. Mantener los pendientes concretos y anotar el trabajo realizado con fecha y una descripción breve.
+- Marcar un pendiente como completado solo cuando se haya resuelto y registrar el resultado en «Realizado». Conservar las entradas anteriores para mantener el historial.
+- Registrar aquí las tareas; explicar las limitaciones documentales de cada obra en su ficha y resumir su estado en «Estado de la investigación».
+
+### Pendiente
+
+- [ ] Corroborar en una fuente primaria la autoría y el título de `01-nature-of-fear`, y verificar su fecha de ejecución.
+- [ ] Acordar con el usuario el vocabulario de etiquetas temáticas, géneros y sensaciones.
+
+### Realizado
+
+- 2026-12-17: Incorporadas las fichas de `01-nature-of-fear` y `02-crowned`, con enlaces a sus imágenes y entradas en el índice del README.
+- 2026-12-17: Documentada la identificación de *june 27 (crowned)* y las limitaciones de la investigación de `01-nature-of-fear`.
+- 2026-12-17: Establecidas las plantillas de pintura y escultura y el formato básico de las fichas.
+- 2026-12-17: Organizado este `AGENTS.md` por temas.
+- 2026-12-17: Añadidos el procedimiento de ingreso de obras y el registro de trabajo pendiente y realizado.
