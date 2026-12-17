@@ -43,4 +43,4 @@ El vocabulario concreto está pendiente de acordar. Las plantillas mantienen `ta
 5. Completar «Historia y contexto» con información documentada y enlaces de respaldo. Reservar «Opinión» para las palabras o ideas del usuario. Eliminar las indicaciones entre corchetes al completar la ficha.
 6. Agregar la ficha al índice de obras de este README.
 
-Las pautas para trabajar en el repositorio están en [AGENTS.md](AGENTS.md).
+Las pautas para trabajar en el repositorio están en [AGENTS.md](AGENTS.md). Los pendientes y las tareas realizadas se mantienen en el [registro de trabajo](registro.md).

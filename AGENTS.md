@@ -31,7 +31,7 @@
 5. Completar el frontmatter, el título y «Historia y contexto» con los datos verificados. Marcar los datos desconocidos como «Por confirmar» y el título desconocido como «Título por confirmar».
 6. Insertar la imagen con un enlace relativo si es local y una descripción alternativa útil. Incorporar los enlaces de respaldo en «Historia y contexto».
 7. Añadir únicamente etiquetas acordadas y reservar «Opinión» para los aportes del usuario. Dejar esos campos vacíos cuando no haya contenido que incorporar.
-8. Actualizar el índice del README y el registro de trabajo de este archivo, indicando lo incorporado y las cuestiones que sigan pendientes.
+8. Actualizar el índice del README y el [registro de trabajo](registro.md), indicando lo incorporado y las cuestiones que sigan pendientes.
 9. Revisar la coherencia de la ficha, los enlaces y el diff antes de hacer commit y publicar en `origin/main`.
 
 ## Investigación y títulos
@@ -57,19 +57,6 @@
 
 ## Registro de trabajo
 
-- Actualizar este registro al terminar cada tarea. Mantener los pendientes concretos y anotar el trabajo realizado con fecha y una descripción breve.
+- Actualizar el [registro de trabajo](registro.md) al terminar cada tarea. Mantener los pendientes concretos y anotar el trabajo realizado con fecha y una descripción breve.
 - Marcar un pendiente como completado solo cuando se haya resuelto y registrar el resultado en «Realizado». Conservar las entradas anteriores para mantener el historial.
-- Registrar aquí las tareas; explicar las limitaciones documentales de cada obra en su ficha y resumir su estado en «Estado de la investigación».
-
-### Pendiente
-
-- [ ] Corroborar en una fuente primaria la autoría y el título de `01-nature-of-fear`, y verificar su fecha de ejecución.
-- [ ] Acordar con el usuario el vocabulario de etiquetas temáticas, géneros y sensaciones.
-
-### Realizado
-
-- 2026-12-17: Incorporadas las fichas de `01-nature-of-fear` y `02-crowned`, con enlaces a sus imágenes y entradas en el índice del README.
-- 2026-12-17: Documentada la identificación de *june 27 (crowned)* y las limitaciones de la investigación de `01-nature-of-fear`.
-- 2026-12-17: Establecidas las plantillas de pintura y escultura y el formato básico de las fichas.
-- 2026-12-17: Organizado este `AGENTS.md` por temas.
-- 2026-12-17: Añadidos el procedimiento de ingreso de obras y el registro de trabajo pendiente y realizado.
+- Registrar las tareas en ese archivo; explicar las limitaciones documentales de cada obra en su ficha y resumir su estado en «Estado de la investigación».
