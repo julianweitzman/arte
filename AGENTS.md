@@ -53,7 +53,7 @@
 
 ## Estado de la investigación
 
-- Estado de la investigación (2026-12-17): `june-27-crowned` corresponde a *june 27 (crowned)*, Nicola Samorì, 2014, óleo sobre cobre, 120 × 100 cm, documentada por gallery rosenfeld. En `01-nature-of-fear`, autoría atribuida por fuentes secundarias y título sin corroboración primaria. La imagen y la ficha de la obra identificada usan el nombre base `june-27-crowned`; `01-nature-of-fear` conserva su identificador hasta verificar el título.
+- Estado de la investigación (2026-12-17): `june-27-crowned` corresponde a *june 27 (crowned)*, Nicola Samorì, 2014, óleo sobre cobre, 120 × 100 cm, documentada por gallery rosenfeld. En `01-nature-of-fear`, autoría atribuida por fuentes secundarias y título sin corroboración primaria; reproducción coincidente publicada en ARTBURGAC en junio de 2013. «The Nature of Fear» también encabeza un artículo de Scene360 de 2017 sobre varias obras y no acredita el título ni la fecha de esta composición. La imagen y la ficha de la obra identificada usan el nombre base `june-27-crowned`; `01-nature-of-fear` conserva su identificador hasta verificar el título.
 
 ## Registro de trabajo
 

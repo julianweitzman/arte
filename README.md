@@ -4,7 +4,7 @@ Colección de artes prácticas organizada en pintura y escultura, con fichas par
 
 ## Obras
 
-Las fichas reúnen datos documentados, descripción y análisis visual. La segunda obra está identificada con fuentes de galería; la primera conserva su título por confirmar porque las denominaciones de internet no pudieron corroborarse en una fuente primaria. Cada ficha detalla los límites de la investigación del 17 de diciembre de 2026. Ambas siguen el formato básico de las plantillas, con metadatos, imagen, historia y contexto, y una sección de opinión reservada al usuario.
+Las fichas reúnen datos documentados, descripción y análisis visual. La segunda obra está identificada con fuentes de galería; la primera conserva su título por confirmar porque las denominaciones de internet no pudieron corroborarse en una fuente primaria. En la primera, una reproducción coincidente circulaba ya en junio de 2013; «The Nature of Fear» también es parte del título de un artículo de 2017 sobre varias obras y no basta para identificarla. Cada ficha detalla los límites de la investigación del 17 de diciembre de 2026. Ambas siguen el formato básico de las plantillas, con metadatos, imagen, historia y contexto, y una sección de opinión reservada al usuario.
 
 | Obra | Archivo |
 | --- | --- |
