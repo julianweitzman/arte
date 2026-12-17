@@ -6,8 +6,6 @@
 - **Fecha de creación:** Por confirmar
 - **Movimiento / período:** Por confirmar
 - **Ubicación o colección:** Por confirmar
-- **Origen del archivo / enlace de consulta:** Por confirmar
-- **Derechos / licencia:** Por confirmar
 
 ## Datos específicos
 
@@ -33,10 +31,6 @@
 ## Análisis personal
 
 [Interpretación, recursos formales, sensaciones y motivos para guardar esta obra. Distinguir opiniones de datos documentados.]
-
-## Fuentes
-
-- [Autor o institución, título del recurso](URL) — dato que respalda; fecha de consulta.
 
 ## Pendientes
 
