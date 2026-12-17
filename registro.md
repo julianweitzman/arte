@@ -2,7 +2,7 @@
 
 ## Pendiente
 
-- [ ] Verificar en una ficha primaria la fecha, técnica y dimensiones de *L’Occhio Occidental*.
+No hay tareas pendientes.
 
 ## Realizado
 
@@ -21,3 +21,4 @@
 - 2026-12-17: Reunidas en `obras/01-nature-of-fear.md` las siete imágenes del artículo de Scene360 y dos ampliaciones (*bujo* y *erupted smile*) documentadas en *L’Age Mur*, exposición compartida con *caton*. Cotejada la imagen local con *L’Occhio Occidentale* en Scene360, y *caton* con la reproducción de gallery rosenfeld. Verificados *Nubifregio* y *Hans Holbein écorché (Estasi)* con el dossier de Kunsthalle Tübingen. Conservada la imagen original, utilizadas reproducciones externas y actualizado el índice. El conjunto editorial está completo; no se ha documentado una serie oficial llamada *The Nature of Fear*.
 - 2026-12-17: Adoptado el título *L’Occhio Occidental* para la imagen aportada por el usuario, según su corrección. Renombrada únicamente esa imagen a `l-occhio-occidental.jpg`, sin alterar su contenido, y actualizados los enlaces. Retirado el título de los pendientes; conservados los demás datos por verificar y el conjunto en una sola ficha.
 - 2026-12-17: Por indicación del usuario, limitada la ficha a *L’Occhio Occidental*, retiradas las otras ocho pinturas y renombrada la ficha a `obras/l-occhio-occidental.md`. Actualizados el índice y el estado de investigación; retirado del alcance el pendiente de la recopilación. Conservados la imagen original y el historial de trabajo.
+- 2026-12-17: Retirada del registro la tarea de verificar fecha, técnica y dimensiones de *L’Occhio Occidental*, por indicación del usuario.
