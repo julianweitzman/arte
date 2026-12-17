@@ -192,7 +192,7 @@ Identificador: `yPdDYjpG_-IEr8UbJgb9w2TOGP0e_0FF_VH0j_ZNh1bxD6h625qZkaPOZBsd0u_p
 
 ### Plan de notas de Pintura académica
 
-83 imágenes extraídas de `Pintura academica-1-001.zip` a `files/`, conservando nombres y contenido. El nombre del grupo procede del ZIP y no verifica la clasificación artística, los títulos ni las autorías. Los ZIP originales se conservan localmente sin incluirlos en este commit.
+83 imágenes extraídas de `Pintura academica-1-001.zip` a `files/`, conservando nombres y contenido. El nombre del grupo procede del ZIP y no verifica la clasificación artística, los títulos ni las autorías. Los ZIP y sus auxiliares se eliminaron después de verificar que las imágenes extraídas conservaban íntegro su contenido.
 
 Cada imagen tiene el mismo plan de investigación y redacción. No se encontraron duplicados binarios entre los tres ZIP ni con la colección; queda pendiente el cotejo visual.
 
@@ -1443,7 +1443,7 @@ Identificador: `La_Liberté_guidant_le_peuple_-_Eugène_Delacroix_-_Musée_du_Lo
 
 ### Plan de notas de Pintura romántica
 
-25 imágenes extraídas de `Pintura romántica -1-001.zip` a `files/`, conservando nombres y contenido. El nombre del grupo procede del ZIP y no verifica la clasificación artística, los títulos ni las autorías. Los ZIP originales se conservan localmente sin incluirlos en este commit.
+25 imágenes extraídas de `Pintura romántica -1-001.zip` a `files/`, conservando nombres y contenido. El nombre del grupo procede del ZIP y no verifica la clasificación artística, los títulos ni las autorías. Los ZIP y sus auxiliares se eliminaron después de verificar que las imágenes extraídas conservaban íntegro su contenido.
 
 Cada imagen tiene el mismo plan de investigación y redacción. No se encontraron duplicados binarios entre los tres ZIP ni con la colección; queda pendiente el cotejo visual.
 
@@ -1824,7 +1824,7 @@ Identificador: `John_Martin_-_Sodom_and_Gomorrah.jpg`.
 
 ### Plan de notas de Pintura simbólica
 
-10 imágenes extraídas de `Pintura simbolica-1-001.zip` a `files/`, conservando nombres y contenido. El nombre del grupo procede del ZIP y no verifica la clasificación artística, los títulos ni las autorías. Los ZIP originales se conservan localmente sin incluirlos en este commit.
+10 imágenes extraídas de `Pintura simbolica-1-001.zip` a `files/`, conservando nombres y contenido. El nombre del grupo procede del ZIP y no verifica la clasificación artística, los títulos ni las autorías. Los ZIP y sus auxiliares se eliminaron después de verificar que las imágenes extraídas conservaban íntegro su contenido.
 
 Cada imagen tiene el mismo plan de investigación y redacción. No se encontraron duplicados binarios entre los tres ZIP ni con la colección; queda pendiente el cotejo visual.
 
@@ -2005,3 +2005,5 @@ Identificador: `ShKOuhW_fq5FATur8dcaDNJQs0TzmHEOFLEnD4ncIbl8OeyRmszMkL4zCvrjC27a
 - 2026-12-17: Registrada la eliminación por el usuario de los 12 archivos auxiliares `:Zone.Identifier`. Conservadas las 12 imágenes y actualizado el plan para reflejar la eliminación.
 
 - 2026-12-17: Extraídas y verificadas 118 imágenes de los ZIP de pintura académica (83), romántica (25) y simbólica (10) a `files/`, sin modificar los originales. Comprobada la ausencia de duplicados binarios y conflictos de nombres. Añadidos en «Pendiente» los planes con una sección por imagen y actualizado el README. ZIP y auxiliares conservados localmente, fuera del commit.
+
+- 2026-12-17: Eliminados, por indicación del usuario, los tres ZIP ya extraídos y sus tres auxiliares `:Zone.Identifier`. Verificado nuevamente que las 118 imágenes de `files/` coinciden con el contenido de los ZIP antes de borrarlos. Actualizado el estado de los planes; conservado el historial.
