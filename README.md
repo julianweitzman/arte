@@ -20,9 +20,9 @@ Las fichas se organizan en dos categorías principales. Cada una admite subgéne
 | [Pintura](plantillas/pintura.md) | Pintura, dibujo, grabado |
 | [Escultura](plantillas/escultura.md) | Bulto redondo, relieve, instalación escultórica |
 
-Los cuadros arquitectónicos se documentan con la plantilla de pintura, indicando «arquitectónico» en el género temático.
+Los cuadros arquitectónicos se documentan con la plantilla de pintura, usando la etiqueta `arquitectonico`.
 
-Los ejemplos son orientativos: completar el campo de subgénero según la obra y ampliar las variantes a medida que crezca la colección.
+Los ejemplos son orientativos: usar etiquetas de género según la obra y ampliar las variantes a medida que crezca la colección.
 
 ## Etiquetas
 
@@ -40,7 +40,7 @@ El vocabulario concreto está pendiente de acordar. Las plantillas mantienen `ta
 2. Copiar la plantilla adecuada a `obras/` y darle un nombre en minúsculas con guiones. Si hay un archivo asociado, usar su mismo nombre base.
 3. Completar los metadatos del frontmatter YAML. Usar el título real en `titulo` y en el encabezado; si se desconoce, indicar «Título por confirmar». No deducirlo del nombre del archivo. Marcar los demás datos desconocidos como «Por confirmar» y omitir los campos que no correspondan. El campo `tags` es una lista de etiquetas; queda vacío (`[]`) hasta acordar cuáles usar.
 4. Insertar la imagen con un enlace relativo y una descripción alternativa útil, por ejemplo `![Descripción de la obra](../files/01-nature-of-fear.jpg)`. También se admite una imagen externa.
-5. Completar «Historia y contexto» con información documentada y enlaces de respaldo. Reservar «Mi interpretación y opinión» para las palabras o ideas del usuario. Eliminar las indicaciones entre corchetes al completar la ficha.
+5. Completar «Historia y contexto» con información documentada y enlaces de respaldo. Reservar «Opinión» para las palabras o ideas del usuario. Eliminar las indicaciones entre corchetes al completar la ficha.
 6. Agregar la ficha al índice de obras de este README.
 
 Las pautas para trabajar en el repositorio están en [AGENTS.md](AGENTS.md).

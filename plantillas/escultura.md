@@ -3,8 +3,6 @@ titulo:
 autoria:
 fecha:
 categoria: escultura
-modalidad:
-genero_tematico:
 tags: []
 ---
 
@@ -16,6 +14,6 @@ tags: []
 
 [Datos históricos y contexto documentado de la obra. Integrar aquí los enlaces que respalden la información.]
 
-## Mi interpretación y opinión
+## Opinión
 
 [Mi lectura de la obra, qué me transmite y qué pienso de ella.]
