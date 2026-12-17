@@ -2,6 +2,8 @@
 
 ## Pendiente
 
+Las 118 imágenes de pintura académica, romántica y simbólica ya tienen una ficha básica de pintura con su enlace. Por indicación del usuario, esta tarea se limita a aplicar la plantilla: la investigación y el contexto de los planes siguientes siguen pendientes.
+
 ### Plan de notas de Arquitectura visionaria
 
 Las 12 imágenes están en `files/`, con nombres basados en sus títulos documentados y una ficha por dibujo. «Arquitectura visionaria» designa el conjunto de trabajo, sin acreditar títulos, autorías ni una serie artística. Los auxiliares `:Zone.Identifier` se eliminaron; no requieren notas propias.
@@ -101,11 +103,11 @@ Identificador: `2UGlpmBLTCX_.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 02 — `1801_Antoine-Jean_Gros_-_Bonaparte_on_the_Bridge_at_Arcole`
 
@@ -116,11 +118,11 @@ Identificador: `1801_Antoine-Jean_Gros_-_Bonaparte_on_the_Bridge_at_Arcole.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 03 — `Alexandre_Cabanel,_Ophelia`
 
@@ -131,11 +133,11 @@ Identificador: `Alexandre_Cabanel,_Ophelia.JPG`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 04 — `Gros_-_First_Consul_Bonaparte`
 
@@ -146,11 +148,11 @@ Identificador: `Gros_-_First_Consul_Bonaparte.png`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 05 — `Titian_-_Cain_and_Abel_-_WGA22778`
 
@@ -161,11 +163,11 @@ Identificador: `Titian_-_Cain_and_Abel_-_WGA22778.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 06 — `ZicZS7I5Hrzt`
 
@@ -176,11 +178,11 @@ Identificador: `ZicZS7I5Hrzt.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 07 — `IjAtjXE-C1Q4`
 
@@ -191,11 +193,11 @@ Identificador: `IjAtjXE-C1Q4.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 08 — `Napoleon_sainthelene`
 
@@ -206,11 +208,11 @@ Identificador: `Napoleon_sainthelene.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 09 — `William-Adolphe_Bouguereau_(1825-1905)_-_Dawn_(1881)`
 
@@ -221,11 +223,11 @@ Identificador: `William-Adolphe_Bouguereau_(1825-1905)_-_Dawn_(1881).jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 10 — `Prayer_in_the_Mosque`
 
@@ -236,11 +238,11 @@ Identificador: `Prayer_in_the_Mosque.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 11 — `iAIqgWEtTn37FP3db_iNLLnnXg6Om3KF61pEZhbh2J0u3Dsd2EnbV46s03vF59pxOLP96BQNPJsHLN1eToW6zidiGjKBKytnCr37Use1O8GYUqj5HlCyd3W-T-1rkL0i_wz65gy8cRhfTeouqKHfzjBgjN8RBKLt8jRcURB9GDMq-83zLAzB1oBxXfkh_lzl`
 
@@ -251,11 +253,11 @@ Identificador: `iAIqgWEtTn37FP3db_iNLLnnXg6Om3KF61pEZhbh2J0u3Dsd2EnbV46s03vF59px
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 12 — `Working_in_Marble_(Gerome)`
 
@@ -266,11 +268,11 @@ Identificador: `Working_in_Marble_(Gerome).jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 13 — `La_Fiancée`
 
@@ -281,11 +283,11 @@ Identificador: `La_Fiancée.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 14 — `William-Adolphe_Bouguereau_(1825-1905)_-_Flora_And_Zephyr_(1875)_transparency`
 
@@ -296,11 +298,11 @@ Identificador: `William-Adolphe_Bouguereau_(1825-1905)_-_Flora_And_Zephyr_(1875)
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 15 — `7QTJuFIAzOolB314aLhsUdl6fET8LwPBtv30Bqfs2jnmxvAwvmwdt3RS3d9zu_gESZSWheuqSkXTzciKdEDhn-cimpTQR7E_9nCPfDUzC1ynuoXLCc2stpv1IW2GtAc9PGWH-t_6Ikv_RmRcCB0uG7UXDQ-O1HUEacD1HLeqEQx-toW-FUxt2qKvwMQ_imvO`
 
@@ -311,11 +313,11 @@ Identificador: `7QTJuFIAzOolB314aLhsUdl6fET8LwPBtv30Bqfs2jnmxvAwvmwdt3RS3d9zu_gE
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 16 — `Jacopo_Tintoretto_-_The_Murder_of_Abel_-_WGA22654`
 
@@ -326,11 +328,11 @@ Identificador: `Jacopo_Tintoretto_-_The_Murder_of_Abel_-_WGA22654.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 17 — `Jules Joseph Lefebvre - 4 Diana, Chasseresse`
 
@@ -341,11 +343,11 @@ Identificador: `Jules Joseph Lefebvre - 4 Diana, Chasseresse.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 18 — `Sacrifice_of_Isaac-Caravaggio_(Uffizi)`
 
@@ -356,11 +358,11 @@ Identificador: `Sacrifice_of_Isaac-Caravaggio_(Uffizi).jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 19 — `William-Adolphe_Bouguereau_-_The_abduction_of_Psyche,_1895 (1)`
 
@@ -371,11 +373,11 @@ Identificador: `William-Adolphe_Bouguereau_-_The_abduction_of_Psyche,_1895 (1).j
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 20 — `Bouguereau_first_kiss`
 
@@ -386,11 +388,11 @@ Identificador: `Bouguereau_first_kiss.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 21 — `Bouguereau-Linnocence`
 
@@ -401,11 +403,11 @@ Identificador: `Bouguereau-Linnocence.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 22 — `eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpbSI6WyJcL2FydHdvcmtcL2ltYWdlRmlsZVwvNjRmMTliNWEzZmY0MS5qcGciLCJyZXNpemUsMTUwMHxmb3JtYXQsd2VicCJdfQ.rI-V0XjnvkgDxeEWU-WsTK1YfmD_5H1ouEGzBGyA30E`
 
@@ -416,11 +418,11 @@ Identificador: `eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpbSI6WyJcL2FydHdvcmtcL2l
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 23 — `Jules_Joseph_Lefebvre_-_Pandora`
 
@@ -431,11 +433,11 @@ Identificador: `Jules_Joseph_Lefebvre_-_Pandora.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 24 — `Fallen_Angel_(Alexandre_Cabanel)`
 
@@ -446,11 +448,11 @@ Identificador: `Fallen_Angel_(Alexandre_Cabanel).jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 25 — `William-Adolphe_Bouguereau_(1825-1905)_-_Return_of_Spring_(1886)`
 
@@ -461,11 +463,11 @@ Identificador: `William-Adolphe_Bouguereau_(1825-1905)_-_Return_of_Spring_(1886)
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 26 — `William-Adolphe_Bouguereau_(1825–1905)_-_L_amour_mouillé_(1891)`
 
@@ -476,11 +478,11 @@ Identificador: `William-Adolphe_Bouguereau_(1825–1905)_-_L_amour_mouillé_(189
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 27 — `JULES_LEFEBVRE_-_La_Cigale_(National_Gallery_of_Victoria,_Melbourne,_1872._Óleo_sobre_lienzo,_186.7_x_123.8_cm)`
 
@@ -491,11 +493,11 @@ Identificador: `JULES_LEFEBVRE_-_La_Cigale_(National_Gallery_of_Victoria,_Melbou
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 28 — `Bonaparte_ante_la_Esfinge,_por_Jean-Léon_Gérôme`
 
@@ -506,11 +508,11 @@ Identificador: `Bonaparte_ante_la_Esfinge,_por_Jean-Léon_Gérôme.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 29 — `Pierre_Auguste_Cot_-_Printemps_-_1873`
 
@@ -521,11 +523,11 @@ Identificador: `Pierre_Auguste_Cot_-_Printemps_-_1873.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 30 — `Jean-Léon_Gérôme,_Phryne_revealed_before_the_Areopagus_(1861)_-_01`
 
@@ -536,11 +538,11 @@ Identificador: `Jean-Léon_Gérôme,_Phryne_revealed_before_the_Areopagus_(1861)
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 31 — `Bouguereau_-_La_toilette_de_Venus,_1873`
 
@@ -551,11 +553,11 @@ Identificador: `Bouguereau_-_La_toilette_de_Venus,_1873.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 32 — `Mary_Magdalene_In_The_Cave`
 
@@ -566,11 +568,11 @@ Identificador: `Mary_Magdalene_In_The_Cave.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 33 — `zVl_NDeWIIP4`
 
@@ -581,11 +583,11 @@ Identificador: `zVl_NDeWIIP4.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 34 — `William-Adolphe_Bouguereau_(1825-1905)_-_Nymphs_and_Satyr_(1873)`
 
@@ -596,11 +598,11 @@ Identificador: `William-Adolphe_Bouguereau_(1825-1905)_-_Nymphs_and_Satyr_(1873)
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 35 — `Karl_Brullov_-_The_Last_Day_of_Pompeii_-_Google_Art_Project`
 
@@ -611,11 +613,11 @@ Identificador: `Karl_Brullov_-_The_Last_Day_of_Pompeii_-_Google_Art_Project.jpg`
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 36 — `Jules Joseph Lefebvre - 4 - La Verdad`
 
@@ -626,11 +628,11 @@ Identificador: `Jules Joseph Lefebvre - 4 - La Verdad.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 37 — `Chloé,_par_Jules_Joseph_Lefebvre`
 
@@ -641,11 +643,11 @@ Identificador: `Chloé,_par_Jules_Joseph_Lefebvre.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 38 — `Alexandre_Cabanel_-_The_Birth_of_Venus_-_Google_Art_Project_2`
 
@@ -656,11 +658,11 @@ Identificador: `Alexandre_Cabanel_-_The_Birth_of_Venus_-_Google_Art_Project_2.jp
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 39 — `Flaming_June,_by_Frederic_Lord_Leighton_(1830-1896)`
 
@@ -671,11 +673,11 @@ Identificador: `Flaming_June,_by_Frederic_Lord_Leighton_(1830-1896).jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 40 — `William-Adolphe_Bouguereau_(1825–1905)_-_Le_Crépuscule_(1882)`
 
@@ -686,11 +688,11 @@ Identificador: `William-Adolphe_Bouguereau_(1825–1905)_-_Le_Crépuscule_(1882)
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 41 — `Jeunesse_de_Bacchus_Bouguereau_1884`
 
@@ -701,11 +703,11 @@ Identificador: `Jeunesse_de_Bacchus_Bouguereau_1884.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 42 — `Bouchot_-_Le_general_Bonaparte_au_Conseil_des_Cinq-Cents`
 
@@ -716,11 +718,11 @@ Identificador: `Bouchot_-_Le_general_Bonaparte_au_Conseil_des_Cinq-Cents.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 43 — `William-Adolphe_Bouguereau_(1825-1905)_-_Pieta_(1876)_modif`
 
@@ -731,11 +733,11 @@ Identificador: `William-Adolphe_Bouguereau_(1825-1905)_-_Pieta_(1876)_modif.jpg`
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 44 — `Jean-Léon_Gérôme_-_Diogenes_-_Walters_37131`
 
@@ -746,11 +748,11 @@ Identificador: `Jean-Léon_Gérôme_-_Diogenes_-_Walters_37131.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 45 — `Danaé_by_Alexandre_Jacques_Chantron`
 
@@ -761,11 +763,11 @@ Identificador: `Danaé_by_Alexandre_Jacques_Chantron.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 46 — `Jules_Joseph_Lefebvre_-_L_amour_Blesse`
 
@@ -776,11 +778,11 @@ Identificador: `Jules_Joseph_Lefebvre_-_L_amour_Blesse.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 47 — `NDIMkB_m2R8SgT-jDCwz9hDf5Eg_j3qvAqeNmxkoGNmGKExbOTJqlDcprcG1EnpToG76Z_kT4VvUK4KNzmmuoqsgvCk-mUyMFsd3GfbA2o8fbpK5JTZZkc5mVmYVO6BuG6WJjnK1vRl4YeSQANzoK3x-M6YLyxNW2JOHkfz1F1ZYwNWB5I-5fr_JtCTltw3K`
 
@@ -791,11 +793,11 @@ Identificador: `NDIMkB_m2R8SgT-jDCwz9hDf5Eg_j3qvAqeNmxkoGNmGKExbOTJqlDcprcG1EnpT
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 48 — `William_Bouguereau_-_El_primer_duelo (1)`
 
@@ -806,11 +808,11 @@ Identificador: `William_Bouguereau_-_El_primer_duelo (1).jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 49 — `Jean-Léon_Gérôme_-_The_Death_of_Caesar_-_Walters_37884`
 
@@ -821,11 +823,11 @@ Identificador: `Jean-Léon_Gérôme_-_The_Death_of_Caesar_-_Walters_37884.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 50 — `vHFtYF6urV4cqKn5RMwxPFgnUoFOUyO4_yEt01qWZzZma-CyJ2F13tBw_P8i4r0pIbZVNcy0yKlp4_4qEWmk7tgSUXJu7xhj6-c2STdwO1I5AT-5h7z471Rbd6qrr_5yyC8cLKRmlFQO1hEJbYTdEzfMOV1K-1qhypR20Ut1PM47pWFrNJ3yQ7eSJ-yHHiNE`
 
@@ -836,11 +838,11 @@ Identificador: `vHFtYF6urV4cqKn5RMwxPFgnUoFOUyO4_yEt01qWZzZma-CyJ2F13tBw_P8i4r0p
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 51 — `NlQDw9KuwL4hMoqj1plr6Ra7z6P_NbVHJY65OVpGFIg-4-UNUzyhTskXu8VuNZN_rguB1aOzbqE8ywAZnTGH6SxpNQbY2m5RHiaUdX84VpkY8yhj80J4azEH3BhliNL1C7Bcr4JEfetA7lSqdFaR8T3fFR8_GHXvsrzr2JcUhIWxxi31S2V9DRzhDQ6GlmNO`
 
@@ -851,11 +853,11 @@ Identificador: `NlQDw9KuwL4hMoqj1plr6Ra7z6P_NbVHJY65OVpGFIg-4-UNUzyhTskXu8VuNZN_
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 52 — `William-Adolphe_Bouguereau_-_Les_Oréades`
 
@@ -866,11 +868,11 @@ Identificador: `William-Adolphe_Bouguereau_-_Les_Oréades.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 53 — `William-Adolphe_Bouguereau_The_Virgin_With_Angels`
 
@@ -881,11 +883,11 @@ Identificador: `William-Adolphe_Bouguereau_The_Virgin_With_Angels.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 54 — `Jacques-Louis_David,_Le_Serment_des_Horaces`
 
@@ -896,11 +898,11 @@ Identificador: `Jacques-Louis_David,_Le_Serment_des_Horaces.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 55 — `Pygmalion_and_Galatea_MET_DT1969`
 
@@ -911,11 +913,11 @@ Identificador: `Pygmalion_and_Galatea_MET_DT1969.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 56 — `Jacques-Louis_David_-_The_Death_of_Socrates_-_Google_Art_Project`
 
@@ -926,11 +928,11 @@ Identificador: `Jacques-Louis_David_-_The_Death_of_Socrates_-_Google_Art_Project
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 57 — `6qgT-547OOzGc22H5UCGSDc_jvMV3qp8WWsUoGDk0V4SWKlFpIfFdpADyKMJyBP0_AMgg8GpI8Bc6Z3S6fcU3UPJ1HATPcCXixwNKDSoIoC3GF7ai38w_whWwjc4PzHpFVsnj72qoP7HrZpqseMS6nud6PGTAYkWlQ_Gm_y1P5Z2T6t7V0FUDASQfM6NWd2R`
 
@@ -941,11 +943,11 @@ Identificador: `6qgT-547OOzGc22H5UCGSDc_jvMV3qp8WWsUoGDk0V4SWKlFpIfFdpADyKMJyBP0
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 58 — `William-Adolphe_Bouguereau_(1825-1905)_-_A_Young_Girl_Defending_Herself_Against_Eros_(1880)`
 
@@ -956,11 +958,11 @@ Identificador: `William-Adolphe_Bouguereau_(1825-1905)_-_A_Young_Girl_Defending_
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 59 — `JULES_LEFEBVRE_-_Sirvienta_(Pera_Museum,_fin._s._XIX._Óleo_sobre_lienzo,_128_x_82.5_cm) (1)`
 
@@ -971,11 +973,11 @@ Identificador: `JULES_LEFEBVRE_-_Sirvienta_(Pera_Museum,_fin._s._XIX._Óleo_sobr
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 60 — `2730`
 
@@ -986,11 +988,11 @@ Identificador: `2730.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 61 — `Ingres,_Napoleon_on_his_Imperial_throne`
 
@@ -1001,11 +1003,11 @@ Identificador: `Ingres,_Napoleon_on_his_Imperial_throne.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 62 — `Jean-Leon_Gerome_Pollice_Verso`
 
@@ -1016,11 +1018,11 @@ Identificador: `Jean-Leon_Gerome_Pollice_Verso.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 63 — `Jacques-Louis_David,_The_Coronation_of_Napoleon_edit`
 
@@ -1031,11 +1033,11 @@ Identificador: `Jacques-Louis_David,_The_Coronation_of_Napoleon_edit.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 64 — `Jean-Léon_Gérôme_-_Young_Greeks_Attending_a_Cock_Fight_-_Google_Art_Project`
 
@@ -1046,11 +1048,11 @@ Identificador: `Jean-Léon_Gérôme_-_Young_Greeks_Attending_a_Cock_Fight_-_Goog
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 65 — `Jean-Auguste-Dominique_Ingres_-_François_Ier_reçoit_les_derniers_soupirs_de_Léonard_de_Vinci_-_PDUT1165_-_Musée_des_Beaux-Arts_de_la_ville_de_Paris`
 
@@ -1061,11 +1063,11 @@ Identificador: `Jean-Auguste-Dominique_Ingres_-_François_Ier_reçoit_les_dernie
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 66 — `Lagedor_W-A_Bouguereau (1)`
 
@@ -1076,11 +1078,11 @@ Identificador: `Lagedor_W-A_Bouguereau (1).jfif`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 67 — `Odalisque_by_Jules_Lefebvre_(1874)`
 
@@ -1091,11 +1093,11 @@ Identificador: `Odalisque_by_Jules_Lefebvre_(1874).jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 68 — `PAUL_DELAROCHE_-_Ejecución_de_Lady_Jane_Grey_(National_Gallery_de_Londres,_1834)`
 
@@ -1106,11 +1108,11 @@ Identificador: `PAUL_DELAROCHE_-_Ejecución_de_Lady_Jane_Grey_(National_Gallery_
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 69 — `Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project`
 
@@ -1121,11 +1123,11 @@ Identificador: `Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_T
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 70 — `Jules Joseph Lefebvre - 1 La muerte de Priamo`
 
@@ -1136,11 +1138,11 @@ Identificador: `Jules Joseph Lefebvre - 1 La muerte de Priamo.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 71 — `Jean_Auguste_Dominique_Ingres_-_The_Spring_-_Google_Art_Project_2`
 
@@ -1151,11 +1153,11 @@ Identificador: `Jean_Auguste_Dominique_Ingres_-_The_Spring_-_Google_Art_Project_
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 72 — `William_Bouguereau_-_Dante_and_Virgile_-_Google_Art_Project_2`
 
@@ -1166,11 +1168,11 @@ Identificador: `William_Bouguereau_-_Dante_and_Virgile_-_Google_Art_Project_2.jp
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 73 — `Maja_desnuda_(museo_del_Prado)`
 
@@ -1181,11 +1183,11 @@ Identificador: `Maja_desnuda_(museo_del_Prado).jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 74 — `Jean-Léon_Gérôme_-_Le_Marché_d_esclaves`
 
@@ -1196,11 +1198,11 @@ Identificador: `Jean-Léon_Gérôme_-_Le_Marché_d_esclaves.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 75 — `Maja_vestida_(Prado)`
 
@@ -1211,11 +1213,11 @@ Identificador: `Maja_vestida_(Prado).jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 76 — `William-Adolphe_Bouguereau_(1825-1905)_-_The_Birth_of_Venus_(1879)`
 
@@ -1226,11 +1228,11 @@ Identificador: `William-Adolphe_Bouguereau_(1825-1905)_-_The_Birth_of_Venus_(187
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 77 — `Orestes_Pursued_by_the_Furies_by_William-Adolphe_Bouguereau_(1862)_-_Google_Art_Project`
 
@@ -1241,11 +1243,11 @@ Identificador: `Orestes_Pursued_by_the_Furies_by_William-Adolphe_Bouguereau_(186
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 78 — `Napoleon_at_the_Great_St._Bernard_-_Jacques-Louis_David_-_Google_Cultural_Institute`
 
@@ -1256,11 +1258,11 @@ Identificador: `Napoleon_at_the_Great_St._Bernard_-_Jacques-Louis_David_-_Google
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 79 — `F0440_Louvre_JL_David_Sabines_INV3691_rwk`
 
@@ -1271,11 +1273,11 @@ Identificador: `F0440_Louvre_JL_David_Sabines_INV3691_rwk.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 80 — `La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Musée_du_Louvre_Peintures_RF_1158`
 
@@ -1286,11 +1288,11 @@ Identificador: `La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Musée_du_
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 81 — `Œdipe_explique_l_énigme_du_sphinx_-_Jean-Auguste_Dominique_Ingres_-_Musée_du_Louvre_Peintures_RF_218`
 
@@ -1301,11 +1303,11 @@ Identificador: `Œdipe_explique_l_énigme_du_sphinx_-_Jean-Auguste_Dominique_Ing
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 82 — `JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19)`
 
@@ -1316,11 +1318,11 @@ Identificador: `JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_(Museo_d
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 83 — `La_Liberté_guidant_le_peuple_-_Eugène_Delacroix_-_Musée_du_Louvre_Peintures_RF_129_-_après_restauration_2024`
 
@@ -1331,11 +1333,11 @@ Identificador: `La_Liberté_guidant_le_peuple_-_Eugène_Delacroix_-_Musée_du_Lo
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 ### Plan de notas de Pintura romántica
 
@@ -1352,11 +1354,11 @@ Identificador: `John_Martin_-_The_Feast_of_Belshazzar_1820_-_(MeisterDrucke-7469
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 02 — `Joshua_Commanding_the_Sun_to_Stand_Still_upon_Gibeon_(1816)_John_Martin_-_NGA_2004.64.1`
 
@@ -1367,11 +1369,11 @@ Identificador: `Joshua_Commanding_the_Sun_to_Stand_Still_upon_Gibeon_(1816)_John
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 03 — `John Martin - Calvary - (MeisterDrucke-15535)`
 
@@ -1382,11 +1384,11 @@ Identificador: `John Martin - Calvary - (MeisterDrucke-15535).jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 04 — `John_Martin_-_The_Deluge_-_Google_Art_Project`
 
@@ -1397,11 +1399,11 @@ Identificador: `John_Martin_-_The_Deluge_-_Google_Art_Project.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 05 — `John_Martin_-_Destruction_of_Tyre_-_Google_Art_Project`
 
@@ -1412,11 +1414,11 @@ Identificador: `John_Martin_-_Destruction_of_Tyre_-_Google_Art_Project.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 06 — `John_Martin_-_Meeting_of_Jacob_and_Esau_-_(MeisterDrucke-36550)`
 
@@ -1427,11 +1429,11 @@ Identificador: `John_Martin_-_Meeting_of_Jacob_and_Esau_-_(MeisterDrucke-36550).
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 07 — `John Martin - Marcus Curtius c1827  - (MeisterDrucke-254966)`
 
@@ -1442,11 +1444,11 @@ Identificador: `John Martin - Marcus Curtius c1827  - (MeisterDrucke-254966).jpg
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 08 — `qnmS3R6UoFfUMlPPs27hzkPLfe5Hdc7BxzWwxYcTG-foAtVBaBAdkK4SEx26b4K-tqVVQxck56dfSAjjCrCjogwa_5f-tSKQjlWaGfZKZyWu3_ZtE64APr4Fpfcxh-6rx41ogFQ1f1bW6RpYd6IfsKu2Z8cAgHh3lhD70bSXHkLQjqT_85nBzhzwoRb3GA7y`
 
@@ -1457,11 +1459,11 @@ Identificador: `qnmS3R6UoFfUMlPPs27hzkPLfe5Hdc7BxzWwxYcTG-foAtVBaBAdkK4SEx26b4K-
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 09 — `John Martin - The Expulsion of Adam and Eve from Paradise 1823-27  - (MeisterDrucke-145962)`
 
@@ -1472,11 +1474,11 @@ Identificador: `John Martin - The Expulsion of Adam and Eve from Paradise 1823-2
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 10 — `John_Martin_-_One_of_the_Seven_Plagues_of_Egypt_The_water_of_the_Nile_turned_blood_red_early_1_-_(MeisterDrucke-1148141)`
 
@@ -1487,11 +1489,11 @@ Identificador: `John_Martin_-_One_of_the_Seven_Plagues_of_Egypt_The_water_of_the
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 11 — `John_Martin_-_The_Deluge_1828_-_(MeisterDrucke-827453)`
 
@@ -1502,11 +1504,11 @@ Identificador: `John_Martin_-_The_Deluge_1828_-_(MeisterDrucke-827453).jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 12 — `John Martin - The Plains of Heaven - (MeisterDrucke-15110)`
 
@@ -1517,11 +1519,11 @@ Identificador: `John Martin - The Plains of Heaven - (MeisterDrucke-15110).jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 13 — `John_Martin_-_Repentance_of_Nineveh_-_(MeisterDrucke-1358581)`
 
@@ -1532,11 +1534,11 @@ Identificador: `John_Martin_-_Repentance_of_Nineveh_-_(MeisterDrucke-1358581).jp
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 14 — `John_Martin_-_The_Covenant_c1843_(oil_on_canvas)_-_(MeisterDrucke-1421430)`
 
@@ -1547,11 +1549,11 @@ Identificador: `John_Martin_-_The_Covenant_c1843_(oil_on_canvas)_-_(MeisterDruck
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 15 — `John_Martin_-_The_Flight_into_Egypt_-_When_He_Arose_He_Took_the_Young_Child_and_His_Mother_by_-_(MeisterDrucke-837562)`
 
@@ -1562,11 +1564,11 @@ Identificador: `John_Martin_-_The_Flight_into_Egypt_-_When_He_Arose_He_Took_the_
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 16 — `John_Martin_-_Christ_Stilleth_the_Tempest_-_(MeisterDrucke-1630060)`
 
@@ -1577,11 +1579,11 @@ Identificador: `John_Martin_-_Christ_Stilleth_the_Tempest_-_(MeisterDrucke-16300
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 17 — `John_Martin_-_Cadmus_and_the_Dragon_-_(MeisterDrucke-959442)`
 
@@ -1592,11 +1594,11 @@ Identificador: `John_Martin_-_Cadmus_and_the_Dragon_-_(MeisterDrucke-959442).jpg
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 18 — `John Martin - Solitude 1843  - (MeisterDrucke-216695)`
 
@@ -1607,11 +1609,11 @@ Identificador: `John Martin - Solitude 1843  - (MeisterDrucke-216695).jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 19 — `Martin,_John_-_The_Seventh_Plague_-_1823`
 
@@ -1622,11 +1624,11 @@ Identificador: `Martin,_John_-_The_Seventh_Plague_-_1823.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 20 — `weka6TQ-4gFitNJu780mLmDQXaBKRCc0LRUQkGK3GVKqq--QizgcxEv5wUGXrNVP2Hkspc-BaKF_RICz_BHTuoT2akCqgNGgNUEgPnzHHlyeGdvzNjG8FsRWHwDKg5MCpl_t_w1y6NTO09w3HeKT0o9ZDAGex-6tsTkksm1GQTNzoWkz-s5wNfcv23WssPVX`
 
@@ -1637,11 +1639,11 @@ Identificador: `weka6TQ-4gFitNJu780mLmDQXaBKRCc0LRUQkGK3GVKqq--QizgcxEv5wUGXrNVP
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 21 — `Ángel_DELLA_Valle_-_La_vuelta_del_malón_-_Google_Art_Project_(cropped)`
 
@@ -1652,11 +1654,11 @@ Identificador: `Ángel_DELLA_Valle_-_La_vuelta_del_malón_-_Google_Art_Project_(
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 22 — `Destruction_of_Pompeii_and_Herculaneum`
 
@@ -1667,11 +1669,11 @@ Identificador: `Destruction_of_Pompeii_and_Herculaneum.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 23 — `John_Martin_Le_Pandemonium_Louvre`
 
@@ -1682,11 +1684,11 @@ Identificador: `John_Martin_Le_Pandemonium_Louvre.jfif`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 24 — `John_Martin_-_The_Great_Day_of_His_Wrath_-_Google_Art_Project`
 
@@ -1697,11 +1699,11 @@ Identificador: `John_Martin_-_The_Great_Day_of_His_Wrath_-_Google_Art_Project.jp
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 25 — `John_Martin_-_Sodom_and_Gomorrah`
 
@@ -1712,11 +1714,11 @@ Identificador: `John_Martin_-_Sodom_and_Gomorrah.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 ### Plan de notas de Pintura simbólica
 
@@ -1733,11 +1735,11 @@ Identificador: `Olydh6LNWXQuhsqPCQQAVz0Gq4j9SU5aeSgoOiwMy8vsexSpAieotgcKnPWN9OD9
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 02 — `luci-3`
 
@@ -1748,11 +1750,11 @@ Identificador: `luci-3.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 03 — `M9F3usYjY2fJMKrMCMy27bTuFNJNY6LeX6PzWYxeHVjoxjT-YrnKhJicSvfLta5VQ_SoU_4waP8ER0oQuV0sSr2x3fvFd549kvK_V1aERTK6YmMju2m9d9jp6I8WKr2qC7TnD7zeY-dR0rmYyiueEkCvVb1r4XRNJ1bACaG8aRruxWY0LBTQaAKGwi808fEX`
 
@@ -1763,11 +1765,11 @@ Identificador: `M9F3usYjY2fJMKrMCMy27bTuFNJNY6LeX6PzWYxeHVjoxjT-YrnKhJicSvfLta5V
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 04 — `gjBiNtqjsaT0pKERWYwyqV6QqoubiK6GDjyCIcRI2vbBg8RXC4TuLrFjRppRMHmihYvKLdwnei0O4D9qHnx30gN8ReIBxjaBubgH9vY3FYi23071qg3NnjCXCuzz2lIiQd8Ca3IObKAe_yOyXGs6ojNhXe6P3yjCHY-62Lm0Vp4FhyfpoG4EmPP2cZVh-YzU`
 
@@ -1778,11 +1780,11 @@ Identificador: `gjBiNtqjsaT0pKERWYwyqV6QqoubiK6GDjyCIcRI2vbBg8RXC4TuLrFjRppRMHmi
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 05 — `p_RwMngWfl_bdk4YC5OYMCSomjg82u9EjKvv6wK0UcvZW_91hYw2yUC8goqwKFRMM_6_xlPFB30ATY9H339ICbRTUx8f8hJvovgpyozow8jO1P17uagCaJOs9nBn6m2A56qewtQg8P-NdtRztM0cJr7x60UxMBVxrrRw2U6_OzA1MamnCfOT8Lo87i9YUhha`
 
@@ -1793,11 +1795,11 @@ Identificador: `p_RwMngWfl_bdk4YC5OYMCSomjg82u9EjKvv6wK0UcvZW_91hYw2yUC8goqwKFRM
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 06 — `vY9Wy-LkXXX74NsoTmfHU-4fy_2DCUq2WKNQoVzEWvW9UGB2M2OkQpRcaQHI64ZHRIe68yNwRba8ZxSSAYhXpvDM-E8RmsOYPMbApuotj3dUY_ylmNt41ACg0oPsUNoKLw0eumzuU5sUfvspZphc3_--_rFEqWpBhxDATsdiPyYVM1GT1oZfMT6NeBgrgLqu`
 
@@ -1808,11 +1810,11 @@ Identificador: `vY9Wy-LkXXX74NsoTmfHU-4fy_2DCUq2WKNQoVzEWvW9UGB2M2OkQpRcaQHI64ZH
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 07 — `Fu2v3dvMGHMutR2zinPuo3WfJJuzZaJ_TW1yV1_952kJK3eRCmBFblsHmwwjEQuuRBGjotuobWrmedwfXg0IGrhQZ4tK1yDFaK0iFLbIlenQDN-CU2ayTgPnXBSPxBIU3czv2W_QtYzCoSJZ2X-cB-GqHsky0-r21dxFxeLEQSvgKlymZb6wa0R0-tcQzn7s`
 
@@ -1823,11 +1825,11 @@ Identificador: `Fu2v3dvMGHMutR2zinPuo3WfJJuzZaJ_TW1yV1_952kJK3eRCmBFblsHmwwjEQuu
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 08 — `l2B_n87PeLQsDGnibM4DE7xkj0vGe0sKr9WO0744PoS-JEjAONw3BiYuIpWa64BEINJcJbTiqEtHJL0M3BuzwwhU8YnsYLWR1Tk7Qflk-tKFRp4EX5QdV1q6fb1Xqu6z5Tz-89yfKtoSrCOTzG-xJ3yijH4Q4T47jtQTJ2Pj2o3JyJNxFsQ-6pgPm-InmC1B`
 
@@ -1838,11 +1840,11 @@ Identificador: `l2B_n87PeLQsDGnibM4DE7xkj0vGe0sKr9WO0744PoS-JEjAONw3BiYuIpWa64BE
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 09 — `Blakebeast1bg`
 
@@ -1853,11 +1855,11 @@ Identificador: `Blakebeast1bg.jpg`.
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 #### Archivo 10 — `ShKOuhW_fq5FATur8dcaDNJQs0TzmHEOFLEnD4ncIbl8OeyRmszMkL4zCvrjC27aL9IiiO6MJLHyGJWJ3ORxVWPuJy_leda9eJ3IfmXmqw8wo_EndmRZHK5ToxBXSwJ-hGjM7HJf66ElZv77UkhjA1RF6ggDaFEi3wv0nV17V-zRQf9tDBZ-ngU7c4Y-WtA1`
 
@@ -1868,11 +1870,11 @@ Identificador: `ShKOuhW_fq5FATur8dcaDNJQs0TzmHEOFLEnD4ncIbl8OeyRmszMkL4zCvrjC27a
 - [ ] Examinar la imagen y comprobar si la obra ya tiene ficha o aparece en otra reproducción de la colección.
 - [ ] Investigar título original, autoría y fecha en fuentes del artista, museos, galerías o catálogos, cotejando visualmente la reproducción.
 - [ ] Registrar las limitaciones documentales en «Estado de la investigación» de `AGENTS.md`. No inferir datos por la apariencia o el nombre del archivo.
-- [ ] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
-- [ ] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
+- [x] Crear una ficha individual en `obras/` a partir de `plantillas/pintura.md`, si corresponde al alcance. Conservar el nombre base de la imagen mientras no se verifique el título; al verificarlo, usar el título como nombre base compartido y actualizar los enlaces según las pautas del repositorio.
+- [x] Completar solo `titulo`, `autoria`, `fecha`, `categoria` y `tags`. Usar «Título por confirmar» y «Por confirmar» cuando falten datos. Usar únicamente etiquetas acordadas que correspondan a la obra; reservar temas y sensaciones para los aportes del usuario.
 - [ ] Añadir el título y la imagen mediante enlace relativo y texto alternativo útil. Redactar «Historia y contexto» con información documentada sobre la obra, el autor y su trasfondo histórico y artístico, citando fuentes pertinentes sin narrar el proceso de identificación.
-- [ ] Dejar «Opinión» vacía hasta contar con aportes del usuario.
-- [ ] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
+- [x] Dejar «Opinión» vacía hasta contar con aportes del usuario.
+- [x] Actualizar el índice del README y el registro de trabajo. Revisar datos, citas, enlaces y diff antes de hacer commit y publicar en `origin/main`.
 
 ## Realizado
 
@@ -1913,3 +1915,5 @@ Identificador: `ShKOuhW_fq5FATur8dcaDNJQs0TzmHEOFLEnD4ncIbl8OeyRmszMkL4zCvrjC27a
 - 2026-12-17: Ajustada la descripción alternativa de *Coupe du Cénotaphe* para distinguir la envolvente piramidal exterior del vacío interior de perfil cónico.
 
 - 2026-12-17: Añadida por indicación del usuario la etiqueta `arquitectura-visionaria` a las doce fichas del conjunto, conservando `arquitectonico`. Incorporada al vocabulario acordado en README y AGENTS.
+
+- 2026-12-17: Creadas las 118 fichas básicas restantes con la plantilla de pintura y enlaces relativos a sus imágenes, por indicación del usuario. Conservados los nombres y originales, los metadatos sin verificar y las secciones de texto vacías. Actualizados el índice y las tareas de creación de fichas; la investigación permanece pendiente.
