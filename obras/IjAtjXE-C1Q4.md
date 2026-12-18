@@ -1,7 +1,7 @@
 ---
-titulo: Título por confirmar
-autoria: Por confirmar
-fecha: Por confirmar
+titulo: "Título por confirmar"
+autoria: "Por confirmar"
+fecha: "Por confirmar"
 categoria: pintura
 tags: []
 ---
