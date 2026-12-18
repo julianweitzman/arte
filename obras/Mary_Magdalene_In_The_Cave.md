@@ -9,7 +9,3 @@ tags: []
 # Título por confirmar
 
 ![Reproducción del cuadro](../files/Mary_Magdalene_In_The_Cave.jpg)
-
-## Historia y contexto
-
-## Opinión

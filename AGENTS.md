@@ -43,6 +43,8 @@
 
 ## Formato de fichas y plantillas
 
+- Desde el 2026-12-18, por indicación del usuario, las fichas de `obras/` contienen únicamente metadatos, título e imagen. No incluyen «Historia y contexto» ni secciones vacías de «Opinión». Esta decisión sustituye las pautas anteriores de redacción de contexto para las fichas; las plantillas se conservan sin cambios.
+
 - «Historia y contexto» debe ser un texto formal sobre la obra, su autor y su trasfondo histórico y artístico. Excluir referencias a la conversación, al usuario o al asistente, a encargos o decisiones de redacción, al origen del archivo de imagen y al procedimiento de cotejo o confirmación de identidad. Las citas deben aportar contexto artístico e histórico, no narrar cómo se identificó la obra.
 - Las plantillas son fichas Markdown para documentar obras, no modelos visuales para generar imágenes. Adaptar sus campos al medio y omitir lo que no corresponda.
 - Las plantillas de pintura y escultura usan un formato básico: metadatos en frontmatter YAML, título, imagen, «Historia y contexto» y «Opinión». No añadir secciones independientes de descripción, análisis técnico o pendientes. Las fichas existentes también siguen este formato.

@@ -9,7 +9,3 @@ tags: []
 # Título por confirmar
 
 ![Reproducción del cuadro](../files/luci-3.jpg)
-
-## Historia y contexto
-
-## Opinión

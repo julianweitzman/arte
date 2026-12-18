@@ -9,7 +9,3 @@ tags: []
 # Título por confirmar
 
 ![Reproducción del cuadro](../files/Bouguereau-Linnocence.jpg)
-
-## Historia y contexto
-
-## Opinión

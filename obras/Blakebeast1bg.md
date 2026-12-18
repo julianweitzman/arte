@@ -9,7 +9,3 @@ tags: []
 # Título por confirmar
 
 ![Reproducción del cuadro](../files/Blakebeast1bg.jpg)
-
-## Historia y contexto
-
-## Opinión

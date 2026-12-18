@@ -2,6 +2,8 @@
 
 ## Pendiente
 
+Actualización del 2026-12-18: las fichas se limitan a metadatos, título e imagen. Las tareas de redactar contexto de los planes históricos siguientes quedan fuera del alcance vigente.
+
 Las 118 imágenes de pintura académica, romántica y simbólica ya tienen una ficha básica de pintura con su enlace. Por indicación del usuario, esta tarea se limita a aplicar la plantilla: la investigación y el contexto de los planes siguientes siguen pendientes.
 
 ### Plan de notas de Arquitectura visionaria
@@ -1917,3 +1919,5 @@ Identificador: `ShKOuhW_fq5FATur8dcaDNJQs0TzmHEOFLEnD4ncIbl8OeyRmszMkL4zCvrjC27a
 - 2026-12-17: Añadida por indicación del usuario la etiqueta `arquitectura-visionaria` a las doce fichas del conjunto, conservando `arquitectonico`. Incorporada al vocabulario acordado en README y AGENTS.
 
 - 2026-12-17: Creadas las 118 fichas básicas restantes con la plantilla de pintura y enlaces relativos a sus imágenes, por indicación del usuario. Conservados los nombres y originales, los metadatos sin verificar y las secciones de texto vacías. Actualizados el índice y las tareas de creación de fichas; la investigación permanece pendiente.
+
+- 2026-12-18: Eliminada «Historia y contexto», incluido su contenido, de las 132 fichas por indicación del usuario. Retirados los encabezados vacíos de «Opinión» para conservar solo metadatos, título e imagen. Actualizadas las pautas y el README; imágenes y plantillas conservadas.

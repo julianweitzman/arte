@@ -9,7 +9,3 @@ tags: []
 # Título por confirmar
 
 ![Reproducción del cuadro](../files/William-Adolphe_Bouguereau_The_Virgin_With_Angels.jpg)
-
-## Historia y contexto
-
-## Opinión

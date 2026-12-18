@@ -9,7 +9,3 @@ tags: []
 # Título por confirmar
 
 ![Reproducción del cuadro](../files/Jean-Leon_Gerome_Pollice_Verso.jpg)
-
-## Historia y contexto
-
-## Opinión

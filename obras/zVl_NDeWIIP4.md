@@ -9,7 +9,3 @@ tags: []
 # Título por confirmar
 
 ![Reproducción del cuadro](../files/zVl_NDeWIIP4.jpg)
-
-## Historia y contexto
-
-## Opinión

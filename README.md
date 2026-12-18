@@ -4,7 +4,7 @@ Colección de artes prácticas organizada en pintura y escultura, con fichas par
 
 ## Obras
 
-Las fichas reúnen datos documentados y contexto, con una sección de opinión reservada al usuario. Cada ficha está dedicada a una obra e indica sus fuentes y los datos pendientes.
+Las fichas contienen únicamente metadatos, título e imagen. Los datos desconocidos se indican como «Por confirmar».
 
 | Obra | Archivo |
 | --- | --- |
@@ -142,7 +142,7 @@ Las fichas reúnen datos documentados y contexto, con una sección de opinión r
 | [Título por confirmar — `Ángel_DELLA_Valle_-_La_vuelta_del_malón_-_Google_Art_Project_(cropped)`](obras/%C3%81ngel_DELLA_Valle_-_La_vuelta_del_mal%C3%B3n_-_Google_Art_Project_%28cropped%29.md) | [Imagen](files/%C3%81ngel_DELLA_Valle_-_La_vuelta_del_mal%C3%B3n_-_Google_Art_Project_%28cropped%29.jpg) |
 | [Título por confirmar — `Œdipe_explique_l_énigme_du_sphinx_-_Jean-Auguste_Dominique_Ingres_-_Musée_du_Louvre_Peintures_RF_218`](obras/%C5%92dipe_explique_l_%C3%A9nigme_du_sphinx_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_218.md) | [Imagen](files/%C5%92dipe_explique_l_%C3%A9nigme_du_sphinx_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_218.jpg) |
 
-Las 118 fichas nuevas aplican la plantilla de pintura y enlazan su imagen; sus datos e historia quedan pendientes de investigación. Los identificadores del índice son nombres de archivo, no títulos verificados.
+Las 118 fichas nuevas enlazan su imagen; sus metadatos quedan pendientes de investigación. Los identificadores del índice son nombres de archivo, no títulos verificados.
 
 ## Planes de trabajo
 
@@ -181,7 +181,7 @@ Comenzaremos por etiquetas de género. Los temas y las sensaciones se añadirán
 2. Copiar la plantilla adecuada a `obras/` y darle un nombre en minúsculas con guiones. Si hay un archivo asociado, usar su mismo nombre base.
 3. Completar los metadatos del frontmatter YAML. Usar el título real en `titulo` y en el encabezado; si se desconoce, indicar «Título por confirmar». No deducirlo del nombre del archivo. Marcar los demás datos desconocidos como «Por confirmar» y omitir los campos que no correspondan. El campo `tags` es una lista de etiquetas; queda vacío (`[]`) hasta acordar cuáles usar.
 4. Insertar la imagen con un enlace relativo y una descripción alternativa útil, por ejemplo `![Descripción de la obra](../files/l-occhio-occidental.jpg)`. También se admite una imagen externa.
-5. Completar «Historia y contexto» con un texto formal sobre la obra, su autor y su trasfondo histórico y artístico. Citar artículos que enriquezcan ese contexto; omitir la conversación, el origen del archivo de imagen y el proceso de identificación. Reservar «Opinión» para las palabras o ideas del usuario. Eliminar las indicaciones entre corchetes al completar la ficha.
+5. Conservar únicamente los metadatos, el título y la imagen; omitir «Historia y contexto» y las secciones vacías de «Opinión».
 6. Agregar la ficha al índice de obras de este README.
 
 Las pautas para trabajar en el repositorio están en [AGENTS.md](AGENTS.md). Los pendientes y las tareas realizadas se mantienen en el [registro de trabajo](registro.md).

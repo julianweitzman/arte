@@ -9,7 +9,3 @@ tags: []
 # Título por confirmar
 
 ![Reproducción del cuadro](../files/Destruction_of_Pompeii_and_Herculaneum.jpg)
-
-## Historia y contexto
-
-## Opinión

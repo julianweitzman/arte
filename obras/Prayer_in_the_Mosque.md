@@ -9,7 +9,3 @@ tags: []
 # Título por confirmar
 
 ![Reproducción del cuadro](../files/Prayer_in_the_Mosque.jpg)
-
-## Historia y contexto
-
-## Opinión

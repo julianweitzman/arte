@@ -9,7 +9,3 @@ tags: []
 # Título por confirmar
 
 ![Reproducción del cuadro](../files/Napoleon_sainthelene.jpg)
-
-## Historia y contexto
-
-## Opinión

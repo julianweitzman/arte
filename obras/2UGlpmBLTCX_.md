@@ -9,7 +9,3 @@ tags: []
 # Título por confirmar
 
 ![Reproducción del cuadro](../files/2UGlpmBLTCX_.jpg)
-
-## Historia y contexto
-
-## Opinión
