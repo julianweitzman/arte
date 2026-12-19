@@ -1,11 +1,12 @@
 ---
-titulo: "Seventh Plague of Egypt"
+titulo: "La séptima plaga de Egipto"
+titulo_documentado: "Seventh Plague of Egypt"
 autoria: "John Martin"
 fecha: "1823"
 categoria: pintura
 tags: []
 ---
 
-# Seventh Plague of Egypt
+# La séptima plaga de Egipto
 
 ![Reproducción del cuadro](../files/seventh-plague-of-egypt.jpg)

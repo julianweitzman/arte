@@ -2,7 +2,7 @@
 
 ## Propósito e idioma
 
-- Este repositorio guarda obras de artes prácticas y fichas para documentarlas. Escribir en español y conservar los títulos originales cuando se conozcan.
+- Este repositorio guarda obras de artes prácticas y fichas para documentarlas. Escribir en español; mostrar los títulos traducidos y conservar los títulos documentados cuando se conozcan.
 
 ## Flujo de trabajo
 
@@ -35,6 +35,8 @@
 9. Revisar la coherencia de la ficha, los enlaces y el diff antes de hacer commit y publicar en `origin/main`.
 
 ## Investigación y títulos
+
+- Desde el 2026-12-19, por petición del usuario, mostrar los títulos en español en `titulo`, encabezados e índice. Conservar el título de la fuente en `titulo_documentado` cuando se traduzca, sin presentarlo necesariamente como título original ni atribuir carácter oficial a la traducción. Esta excepción amplía los metadatos de las fichas y sustituye la preferencia anterior por mostrar el título original. Mantener los nombres de archivo existentes y el historial de investigación. Los títulos desconocidos siguen como «Título por confirmar».
 
 - No inferir autoría, fecha, técnica, licencia ni procedencia a partir de la apariencia de una imagen. Indicar «Por confirmar» cuando falten datos y verificar los datos que se incorporen.
 - Distinguir descripción observable, contexto documentado y análisis personal. Usar el título real de la obra en el encabezado y en el índice; nunca deducirlo del nombre de la imagen. Si se desconoce, indicar «Título por confirmar» (no «Sin título», salvo que ese sea el título documentado). Los nombres de archivo son identificadores y no acreditan el título.

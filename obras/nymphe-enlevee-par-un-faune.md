@@ -1,11 +1,12 @@
 ---
-titulo: "Nymphe enlevée par un faune"
+titulo: "Ninfa raptada por un fauno"
+titulo_documentado: "Nymphe enlevée par un faune"
 autoria: "Alexandre Cabanel"
 fecha: "1860"
 categoria: pintura
 tags: []
 ---
 
-# Nymphe enlevée par un faune
+# Ninfa raptada por un fauno
 
-![Nymphe enlevée par un faune](../files/nymphe-enlevee-par-un-faune.jpeg)
+![Ninfa raptada por un fauno](../files/nymphe-enlevee-par-un-faune.jpeg)

@@ -1880,6 +1880,8 @@ Identificador: `ShKOuhW_fq5FATur8dcaDNJQs0TzmHEOFLEnD4ncIbl8OeyRmszMkL4zCvrjC27a
 
 ## Realizado
 
+- 2026-12-19: Traducidos al español los títulos de 123 fichas y sus entradas en el índice. Conservados los títulos de las fuentes en `titulo_documentado`, los nombres de archivo y el historial de investigación. Permanecen los títulos ya escritos en español, Pandora y los cinco títulos por confirmar. Corregida la entrada desactualizada del índice de *El último día de Pompeya* para reflejar el título ya documentado en su ficha. Revisados metadatos, encabezados, enlaces e integridad de los archivos de imagen.
+
 - 2026-12-17: Incorporadas las fichas de `01-nature-of-fear` y `02-crowned`, con enlaces a sus imágenes y entradas en el índice del README.
 - 2026-12-17: Documentada la identificación de *june 27 (crowned)* y las limitaciones de la investigación de `01-nature-of-fear`.
 - 2026-12-17: Establecidas las plantillas de pintura y escultura y el formato básico de las fichas.

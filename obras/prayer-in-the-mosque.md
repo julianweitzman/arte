@@ -1,11 +1,12 @@
 ---
-titulo: "Prayer in the Mosque"
+titulo: "La oración en la mezquita"
+titulo_documentado: "Prayer in the Mosque"
 autoria: "Jean-Léon Gérôme"
 fecha: "1871"
 categoria: pintura
 tags: [religioso]
 ---
 
-# Prayer in the Mosque
+# La oración en la mezquita
 
 ![Reproducción del cuadro](../files/prayer-in-the-mosque.jpg)

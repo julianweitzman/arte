@@ -1,11 +1,12 @@
 ---
-titulo: "Repentance of Nineveh"
+titulo: "El arrepentimiento de Nínive"
+titulo_documentado: "Repentance of Nineveh"
 autoria: "John Martin"
 fecha: "Hacia 1840"
 categoria: pintura
 tags: [religioso]
 ---
 
-# Repentance of Nineveh
+# El arrepentimiento de Nínive
 
-![Repentance of Nineveh](../files/repentance-of-nineveh.jpg)
+![El arrepentimiento de Nínive](../files/repentance-of-nineveh.jpg)

@@ -1,11 +1,12 @@
 ---
-titulo: "Pollice Verso"
+titulo: "Con el pulgar vuelto"
+titulo_documentado: "Pollice Verso"
 autoria: "Jean-Léon Gérôme"
 fecha: "1872"
 categoria: pintura
 tags: []
 ---
 
-# Pollice Verso
+# Con el pulgar vuelto
 
-![Pollice Verso](../files/pollice-verso.jpg)
+![Con el pulgar vuelto](../files/pollice-verso.jpg)

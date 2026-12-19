@@ -1,11 +1,12 @@
 ---
-titulo: "Dante et Virgile"
+titulo: "Dante y Virgilio"
+titulo_documentado: "Dante et Virgile"
 autoria: "William-Adolphe Bouguereau"
 fecha: "1850"
 categoria: pintura
 tags: []
 ---
 
-# Dante et Virgile
+# Dante y Virgilio
 
 ![Reproducción del cuadro](../files/dante-et-virgile.jpg)

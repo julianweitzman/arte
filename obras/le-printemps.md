@@ -1,11 +1,12 @@
 ---
-titulo: "Le Printemps"
+titulo: "La primavera"
+titulo_documentado: "Le Printemps"
 autoria: "Pierre-Auguste Cot"
 fecha: "1873"
 categoria: pintura
 tags: []
 ---
 
-# Le Printemps
+# La primavera
 
-![Le Printemps](../files/le-printemps.jpg)
+![La primavera](../files/le-printemps.jpg)

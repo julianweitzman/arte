@@ -1,11 +1,12 @@
 ---
-titulo: "L’Amour mouillé"
+titulo: "El Amor mojado"
+titulo_documentado: "L’Amour mouillé"
 autoria: "William-Adolphe Bouguereau"
 fecha: "1891"
 categoria: pintura
 tags: []
 ---
 
-# L’Amour mouillé
+# El Amor mojado
 
-![L’Amour mouillé](../files/lamour-mouille.jpg)
+![El Amor mojado](../files/lamour-mouille.jpg)

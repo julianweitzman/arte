@@ -1,11 +1,12 @@
 ---
-titulo: "The Destruction of Sodom and Gomorrah"
+titulo: "La destrucción de Sodoma y Gomorra"
+titulo_documentado: "The Destruction of Sodom and Gomorrah"
 autoria: "John Martin"
 fecha: "1852"
 categoria: pintura
 tags: [religioso]
 ---
 
-# The Destruction of Sodom and Gomorrah
+# La destrucción de Sodoma y Gomorra
 
-![The Destruction of Sodom and Gomorrah](../files/the-destruction-of-sodom-and-gomorrah.jpg)
+![La destrucción de Sodoma y Gomorra](../files/the-destruction-of-sodom-and-gomorrah.jpg)

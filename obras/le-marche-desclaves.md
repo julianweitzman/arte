@@ -1,11 +1,12 @@
 ---
-titulo: "Le Marché d’esclaves"
+titulo: "El mercado de esclavos"
+titulo_documentado: "Le Marché d’esclaves"
 autoria: "Jean-Léon Gérôme"
 fecha: "1866"
 categoria: pintura
 tags: []
 ---
 
-# Le Marché d’esclaves
+# El mercado de esclavos
 
-![Le Marché d’esclaves](../files/le-marche-desclaves.jpg)
+![El mercado de esclavos](../files/le-marche-desclaves.jpg)

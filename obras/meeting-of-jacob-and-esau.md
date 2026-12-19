@@ -1,11 +1,12 @@
 ---
-titulo: "Meeting of Jacob and Esau"
+titulo: "El encuentro de Jacob y Esaú"
+titulo_documentado: "Meeting of Jacob and Esau"
 autoria: "John Martin"
 fecha: "Por confirmar"
 categoria: pintura
 tags: [religioso]
 ---
 
-# Meeting of Jacob and Esau
+# El encuentro de Jacob y Esaú
 
-![Meeting of Jacob and Esau](../files/meeting-of-jacob-and-esau.jpg)
+![El encuentro de Jacob y Esaú](../files/meeting-of-jacob-and-esau.jpg)

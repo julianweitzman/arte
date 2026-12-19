@@ -1,11 +1,12 @@
 ---
-titulo: "L’âge d’or"
+titulo: "La edad de oro"
+titulo_documentado: "L’âge d’or"
 autoria: "William-Adolphe Bouguereau"
 fecha: "1863"
 categoria: pintura
 tags: []
 ---
 
-# L’âge d’or
+# La edad de oro
 
 ![Reproducción del cuadro](../files/lage-dor.jfif)

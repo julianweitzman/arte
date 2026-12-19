@@ -1,11 +1,12 @@
 ---
-titulo: "Phryné devant l’Aréopage"
+titulo: "Friné ante el Areópago"
+titulo_documentado: "Phryné devant l’Aréopage"
 autoria: "Jean-Léon Gérôme"
 fecha: "1861"
 categoria: pintura
 tags: []
 ---
 
-# Phryné devant l’Aréopage
+# Friné ante el Areópago
 
-![Phryné devant l’Aréopage](../files/phryne-devant-lareopage.jpg)
+![Friné ante el Areópago](../files/phryne-devant-lareopage.jpg)

@@ -1,11 +1,12 @@
 ---
-titulo: "Le Ravissement de Psyché"
+titulo: "El rapto de Psique"
+titulo_documentado: "Le Ravissement de Psyché"
 autoria: "William-Adolphe Bouguereau"
 fecha: "1895"
 categoria: pintura
 tags: []
 ---
 
-# Le Ravissement de Psyché
+# El rapto de Psique
 
-![Le Ravissement de Psyché](../files/le-ravissement-de-psyche.jpg)
+![El rapto de Psique](../files/le-ravissement-de-psyche.jpg)

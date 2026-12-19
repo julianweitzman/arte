@@ -1,11 +1,12 @@
 ---
-titulo: "Le 28 juillet 1830. La Liberté guidant le peuple"
+titulo: "El 28 de julio de 1830. La Libertad guiando al pueblo"
+titulo_documentado: "Le 28 juillet 1830. La Liberté guidant le peuple"
 autoria: "Eugène Delacroix"
 fecha: "1830"
 categoria: pintura
 tags: []
 ---
 
-# Le 28 juillet 1830. La Liberté guidant le peuple
+# El 28 de julio de 1830. La Libertad guiando al pueblo
 
-![Le 28 juillet 1830. La Liberté guidant le peuple](../files/le-28-juillet-1830-la-liberte-guidant-le-peuple.jpg)
+![El 28 de julio de 1830. La Libertad guiando al pueblo](../files/le-28-juillet-1830-la-liberte-guidant-le-peuple.jpg)

@@ -1,11 +1,12 @@
 ---
-titulo: "The Execution of Lady Jane Grey"
+titulo: "La ejecución de lady Jane Grey"
+titulo_documentado: "The Execution of Lady Jane Grey"
 autoria: "Paul Delaroche"
 fecha: "1833"
 categoria: pintura
 tags: []
 ---
 
-# The Execution of Lady Jane Grey
+# La ejecución de lady Jane Grey
 
-![The Execution of Lady Jane Grey](../files/the-execution-of-lady-jane-grey.jpg)
+![La ejecución de lady Jane Grey](../files/the-execution-of-lady-jane-grey.jpg)

@@ -1,11 +1,12 @@
 ---
-titulo: "La Fiancée"
+titulo: "La prometida"
+titulo_documentado: "La Fiancée"
 autoria: "Jules Joseph Lefebvre"
 fecha: "Por confirmar"
 categoria: pintura
 tags: []
 ---
 
-# La Fiancée
+# La prometida
 
-![La Fiancée](../files/la-fiancee.jpg)
+![La prometida](../files/la-fiancee.jpg)

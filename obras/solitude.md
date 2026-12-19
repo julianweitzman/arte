@@ -1,11 +1,12 @@
 ---
-titulo: "Solitude"
+titulo: "Soledad"
+titulo_documentado: "Solitude"
 autoria: "John Martin"
 fecha: "1843"
 categoria: pintura
 tags: []
 ---
 
-# Solitude
+# Soledad
 
 ![Reproducción del cuadro](../files/solitude.jpg)

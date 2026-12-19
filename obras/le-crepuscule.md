@@ -1,11 +1,12 @@
 ---
-titulo: "Le Crépuscule"
+titulo: "El crepúsculo"
+titulo_documentado: "Le Crépuscule"
 autoria: "William-Adolphe Bouguereau"
 fecha: "1882"
 categoria: pintura
 tags: []
 ---
 
-# Le Crépuscule
+# El crepúsculo
 
-![Le Crépuscule](../files/le-crepuscule.jpg)
+![El crepúsculo](../files/le-crepuscule.jpg)

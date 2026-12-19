@@ -1,11 +1,12 @@
 ---
-titulo: "Belshazzar’s Feast"
+titulo: "El festín de Baltasar"
+titulo_documentado: "Belshazzar’s Feast"
 autoria: "John Martin"
 fecha: "1820"
 categoria: pintura
 tags: [religioso]
 ---
 
-# Belshazzar’s Feast
+# El festín de Baltasar
 
 ![Reproducción del cuadro](../files/belshazzars-feast.jpg)

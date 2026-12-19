@@ -1,11 +1,12 @@
 ---
-titulo: "Les Sabines"
+titulo: "Las sabinas"
+titulo_documentado: "Les Sabines"
 autoria: "Jacques-Louis David"
 fecha: "1799"
 categoria: pintura
 tags: []
 ---
 
-# Les Sabines
+# Las sabinas
 
-![Les Sabines](../files/les-sabines.jpg)
+![Las sabinas](../files/les-sabines.jpg)

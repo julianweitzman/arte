@@ -1,11 +1,12 @@
 ---
-titulo: "Les Oréades"
+titulo: "Las oréades"
+titulo_documentado: "Les Oréades"
 autoria: "William-Adolphe Bouguereau"
 fecha: "1902"
 categoria: pintura
 tags: []
 ---
 
-# Les Oréades
+# Las oréades
 
-![Les Oréades](../files/les-oreades.jpg)
+![Las oréades](../files/les-oreades.jpg)

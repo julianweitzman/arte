@@ -1,11 +1,12 @@
 ---
-titulo: "Orestes Pursued by the Furies"
+titulo: "Orestes perseguido por las Furias"
+titulo_documentado: "Orestes Pursued by the Furies"
 autoria: "William-Adolphe Bouguereau"
 fecha: "1862"
 categoria: pintura
 tags: []
 ---
 
-# Orestes Pursued by the Furies
+# Orestes perseguido por las Furias
 
-![Orestes Pursued by the Furies](../files/orestes-pursued-by-the-furies.jpg)
+![Orestes perseguido por las Furias](../files/orestes-pursued-by-the-furies.jpg)

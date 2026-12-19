@@ -1,11 +1,12 @@
 ---
-titulo: "Diogenes"
+titulo: "Diógenes"
+titulo_documentado: "Diogenes"
 autoria: "Jean-Léon Gérôme"
 fecha: "1860"
 categoria: pintura
 tags: []
 ---
 
-# Diogenes
+# Diógenes
 
-![Diogenes](../files/diogenes.jpg)
+![Diógenes](../files/diogenes.jpg)

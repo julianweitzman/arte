@@ -1,11 +1,12 @@
 ---
-titulo: "L’Ange déchu"
+titulo: "El ángel caído"
+titulo_documentado: "L’Ange déchu"
 autoria: "Alexandre Cabanel"
 fecha: "1847"
 categoria: pintura
 tags: []
 ---
 
-# L’Ange déchu
+# El ángel caído
 
-![L’Ange déchu](../files/lange-dechu.jpg)
+![El ángel caído](../files/lange-dechu.jpg)

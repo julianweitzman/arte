@@ -1,11 +1,12 @@
 ---
-titulo: "One of the Seven Plagues of Egypt"
+titulo: "Una de las siete plagas de Egipto"
+titulo_documentado: "One of the Seven Plagues of Egypt"
 autoria: "John Martin"
 fecha: "Por confirmar"
 categoria: pintura
 tags: [religioso]
 ---
 
-# One of the Seven Plagues of Egypt
+# Una de las siete plagas de Egipto
 
-![One of the Seven Plagues of Egypt](../files/one-of-the-seven-plagues-of-egypt.jpg)
+![Una de las siete plagas de Egipto](../files/one-of-the-seven-plagues-of-egypt.jpg)

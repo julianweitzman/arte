@@ -1,11 +1,12 @@
 ---
-titulo: "Premier deuil"
+titulo: "El primer duelo"
+titulo_documentado: "Premier deuil"
 autoria: "William-Adolphe Bouguereau"
 fecha: "1888"
 categoria: pintura
 tags: [religioso]
 ---
 
-# Premier deuil
+# El primer duelo
 
 ![Reproducción del cuadro](../files/premier-deuil.jpg)

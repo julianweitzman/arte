@@ -1,11 +1,12 @@
 ---
-titulo: "Flaming June"
+titulo: "Junio ardiente"
+titulo_documentado: "Flaming June"
 autoria: "Frederic Leighton"
 fecha: "1895"
 categoria: pintura
 tags: []
 ---
 
-# Flaming June
+# Junio ardiente
 
-![Flaming June](../files/flaming-june.jpg)
+![Junio ardiente](../files/flaming-june.jpg)

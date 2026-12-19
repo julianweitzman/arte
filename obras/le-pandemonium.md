@@ -1,11 +1,12 @@
 ---
-titulo: "Le Pandemonium"
+titulo: "El Pandemónium"
+titulo_documentado: "Le Pandemonium"
 autoria: "John Martin"
 fecha: "1841"
 categoria: pintura
 tags: []
 ---
 
-# Le Pandemonium
+# El Pandemónium
 
 ![Reproducción del cuadro](../files/le-pandemonium.jfif)

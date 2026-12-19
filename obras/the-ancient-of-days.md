@@ -1,11 +1,12 @@
 ---
-titulo: "The Ancient of Days"
+titulo: "El Anciano de los Días"
+titulo_documentado: "The Ancient of Days"
 autoria: "William Blake"
 fecha: "Por confirmar"
 categoria: pintura
 tags: []
 ---
 
-# The Ancient of Days
+# El Anciano de los Días
 
-![The Ancient of Days](../files/the-ancient-of-days.jfif)
+![El Anciano de los Días](../files/the-ancient-of-days.jfif)
